@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Diverse Industries Inc. — AI + Business Consulting</title>
-  <meta name="description" content="Diverse Industries Inc. delivers production-grade AI tools and expert business consulting across real estate, staffing, process improvement, and more." />
-  <meta property="og:title" content="Diverse Industries Inc. — AI + Business Consulting" />
-  <meta property="og:description" content="From AI-powered deal analysis to business strategy consulting — Diverse Industries Inc. has the tools and expertise to move your business forward." />
+  <title>Diverse Industries Inc. — Business Consulting & AI Tools</title>
+  <meta name="description" content="Business consulting for solo real estate agents, mortgage brokers, and small business owners — Business Strategy, AI Integration, Staffing & Talent, and Sales & Marketing — plus 29 apps you own." />
+  <meta property="og:title" content="Diverse Industries Inc. — Business Consulting & AI Tools" />
+  <meta property="og:description" content="Business consulting for solo agents, mortgage brokers, and small business owners — four advisory engagements plus the Business Finance Suite, and 29 apps you own." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://diverseindustriesinc.com" />
-  <link rel="canonical" href="https://diverseindustriesinc.com" />
+  <meta property="og:url" content="https://www.diverseindustriesinc.com" />
+  <link rel="canonical" href="https://www.diverseindustriesinc.com/" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/diverse-logo-32.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="assets/diverse-logo-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="assets/diverse-logo-180.png" />
-  <meta property="og:image" content="https://diverseindustriesinc.com/assets/og-image.png" />
+  <meta property="og:image" content="https://www.diverseindustriesinc.com/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://diverseindustriesinc.com/assets/og-image.png" />
+  <meta name="twitter:image" content="https://www.diverseindustriesinc.com/assets/og-image.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -159,7 +159,6 @@
       height: 36px;
       width: auto;
       flex-shrink: 0;
-      border-radius: 8px;
     }
     .nav-brand-text {
       font-size: 0.7rem;
@@ -307,7 +306,30 @@
     .hero-content {
       position: relative;
       z-index: 2;
-      padding: 140px 0 80px;
+      padding: 88px 24px 56px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 56px;
+      align-items: center;
+    }
+    /* Left column: badge, headline, sub, CTAs */
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      min-width: 0;
+    }
+    /* Right column: brand mark + stats, self-contained panel */
+    .hero-panel {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 28px;
+      min-width: 0;
+      padding: 40px 36px;
+      background: rgba(255,255,255,0.035);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 24px;
     }
     .hero-badge {
       display: inline-flex;
@@ -336,11 +358,11 @@
       50% { opacity: 0.5; transform: scale(1.4); }
     }
     .hero h1 {
-      font-size: clamp(3.2rem, 7.5vw, 6rem);
+      font-size: clamp(2.5rem, 5.2vw, 4.25rem);
       font-weight: 900;
       color: var(--white);
-      line-height: 1.0;
-      margin-bottom: 28px;
+      line-height: 1.05;
+      margin-bottom: 24px;
       max-width: 820px;
       letter-spacing: -0.03em;
     }
@@ -354,8 +376,8 @@
       font-size: clamp(1.05rem, 2vw, 1.2rem);
       color: rgba(255,255,255,0.55);
       max-width: 520px;
-      line-height: 1.75;
-      margin-bottom: 40px;
+      line-height: 1.7;
+      margin-bottom: 36px;
       font-weight: 400;
     }
     .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
@@ -384,6 +406,15 @@
       padding-top: 36px;
       border-top: 1px solid rgba(255,255,255,0.07);
     }
+    /* Stats live inside the right-hand hero panel: tighter, centred, no extra top margin */
+    .hero-panel .hero-stats {
+      gap: 32px;
+      margin-top: 0;
+      padding-top: 28px;
+      width: 100%;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
     .hero-stat-value {
       font-size: 2rem;
       font-weight: 900;
@@ -409,7 +440,7 @@
 
 
 
-    /* ─── Trusted By strip ─── */
+    /* ─── Tech stack strip ─── */
     .trusted-by {
       background: var(--white);
       padding: 48px 0;
@@ -506,64 +537,52 @@
       line-height: 1.65;
     }
 
-    /* ─── Testimonials ─── */
-    .testimonials { background: var(--surface); }
-    .testimonials-grid {
+    /* ─── Advisory (Business Consulting) ─── */
+    .advisory { background: var(--white); }
+    .advisory-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-top: 8px;
     }
-    .testimonial-card {
+    .advisory-card {
       background: var(--white);
-      border-radius: 16px;
-      padding: 32px;
       border: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      position: relative;
+      transition: transform .25s, box-shadow .25s, border-color .25s;
     }
-    .testimonial-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
-    .testimonial-stars {
-      display: flex;
-      gap: 3px;
-    }
-    .testimonial-stars svg { width: 16px; height: 16px; fill: var(--gold); }
-    .testimonial-quote {
-      font-size: 0.95rem;
-      color: var(--text);
-      line-height: 1.7;
-      flex: 1;
-      font-style: italic;
-    }
-    .testimonial-author {
+    .advisory-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: rgba(245,166,35,.3); }
+    .advisory-card h3 { font-size: 1.05rem; font-weight: 700; color: var(--navy); margin-bottom: 10px; }
+    .advisory-card p { font-size: .92rem; color: var(--muted); line-height: 1.65; margin-bottom: 16px; }
+    .advisory-card .service-link { display: inline-flex; align-items: center; gap: 6px; font-size: .8rem; font-weight: 700; color: var(--gold-dark); }
+    .advisory-card .service-link svg { width: 14px; height: 14px; }
+    .advisory-spotlight {
+      margin-top: 24px;
+      background: var(--navy);
+      border-radius: var(--radius);
+      padding: 32px 36px;
       display: flex;
       align-items: center;
-      gap: 12px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
+      justify-content: space-between;
+      gap: 32px;
+      flex-wrap: wrap;
     }
-    .testimonial-avatar {
-      width: 42px; height: 42px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--navy), var(--navy-mid));
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--gold);
-      font-size: 1rem;
-      font-weight: 700;
-      flex-shrink: 0;
-    }
-    .testimonial-name {
-      font-size: 0.875rem;
-      font-weight: 700;
-      color: var(--navy);
-    }
-    .testimonial-role {
-      font-size: 0.75rem;
-      color: var(--muted);
-    }
+    .advisory-spotlight-label { display:inline-block; font-size:.72rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color: var(--gold); margin-bottom: 8px; }
+    .advisory-spotlight h3 { font-size: 1.35rem; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+    .advisory-spotlight p { color: rgba(255,255,255,.72); font-size: .95rem; line-height: 1.65; max-width: 680px; }
+    .advisory-spotlight .btn-gold { background: var(--gold); color: var(--navy); font-weight: 700; padding: 16px 32px; border-radius: var(--radius-sm); white-space: nowrap; }
+    .advisory-spotlight .btn-gold:hover { background: var(--gold-dark); }
+
+    /* ─── Engagement Process ─── */
+    .engagement { background: var(--surface); }
+    .engagement-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+    .engagement-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px 24px; }
+    /* numeral sits on the existing gold step badge; the spec value var(--gold) rendered gold-on-gold and was illegible */
+    .engagement-card .step-number { font-size: 2rem; font-weight: 800; color: var(--navy); line-height: 1; margin-bottom: 12px; }
+    .engagement-card h3 { font-size: 1.05rem; font-weight: 700; color: var(--navy); margin-bottom: 10px; }
+    .engagement-card p { font-size: .92rem; color: var(--muted); line-height: 1.65; }
 
     /* ─── Count-up animation ─── */
     .count-up { transition: color 0.3s; }
@@ -918,9 +937,20 @@
     .footer-brand .nav-logo-main { color: var(--white); font-size: 1.15rem; }
     .footer-brand .nav-logo-sub { color: rgba(255,255,255,0.5); }
     .footer-brand p { margin-top: 16px; font-size: 0.875rem; line-height: 1.7; }
-    .footer-logo-img { height: 52px; width: auto; margin-bottom: 4px; }
-    .hero-logo-img { height: 96px; width: auto; margin: 0 auto 18px; display: block; filter: drop-shadow(0 8px 24px rgba(0,0,0,0.35)); }
-    .about-logo-img { height: 64px; width: auto; margin-bottom: 18px; display: block; box-shadow: 0 4px 16px rgba(10,37,64,0.18); border-radius: 12px; }
+    .footer-logo-img { height: 40px; width: auto; flex-shrink: 0; }
+    .hero-logo-img { height: 112px; width: auto; margin: 0; display: block; justify-self: center; filter: drop-shadow(0 8px 22px rgba(0,0,0,0.4)); }
+    .about-logo-img { height: 64px; width: auto; margin-bottom: 18px; display: block; filter: drop-shadow(0 4px 12px rgba(10,37,64,0.22)); }
+    /* Footer brand lockup: vector mark + live wordmark */
+    .footer-brand-lockup { display: flex; align-items: center; gap: 12px; margin-bottom: 4px; }
+    .footer-brand-text {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: 0.08em;
+      line-height: 1.3;
+      white-space: nowrap;
+    }
     .footer-col h4 {
       font-size: 0.8rem;
       font-weight: 700;
@@ -972,10 +1002,28 @@
     .reveal-delay-4 { transition-delay: 0.4s; }
 
     /* ─── Responsive updates ─── */
+    @media (max-width: 1023px) {
+      /* Hero stacks in one column: mark, copy, then the stat row */
+      .hero-content {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+        padding: 88px 24px 56px;
+        align-items: start;
+      }
+      .hero-panel { display: contents; }
+      .hero-logo-img { order: -1; height: 96px; }
+      .hero-panel .hero-stats { justify-content: flex-start; gap: 28px; }
+    }
     @media (max-width: 1024px) {
       :root { --section-py: 80px; }
+      .nav-links { gap: 0; }
+      .nav-links a { padding: 6px 8px; font-size: 0.8rem; }
+      .nav-links a::after { left: 8px; right: 8px; }
+      .nav-cta { padding: 10px 12px; }
       .footer-main { grid-template-columns: 1fr 1fr; }
-      .testimonials-grid { grid-template-columns: 1fr 1fr; }
+      .advisory-grid { grid-template-columns: repeat(2, 1fr); }
+      .advisory-spotlight { padding: 28px; }
+      .engagement-grid { grid-template-columns: repeat(2, 1fr); }
       .steps-grid::before { display: none; }
     }
     @media (max-width: 768px) {
@@ -988,7 +1036,9 @@
       .about-stats { grid-template-columns: 1fr 1fr; }
       .footer-main { grid-template-columns: 1fr; gap: 32px; }
       .footer-bottom { flex-direction: column; align-items: flex-start; }
-      .testimonials-grid { grid-template-columns: 1fr; }
+      .advisory-grid { grid-template-columns: 1fr; }
+      .advisory-spotlight { flex-direction: column; align-items: flex-start; }
+      .engagement-grid { grid-template-columns: 1fr; }
       .steps-grid { grid-template-columns: 1fr; gap: 32px; }
       .steps-grid::before { display: none; }
       .trusted-logos { gap: 24px; }
@@ -1000,8 +1050,341 @@
       .hero-ctas .btn { width: 100%; justify-content: center; }
       .catalog-cta-btns { flex-direction: column; align-items: center; }
       .catalog-cta-btns .btn { width: 100%; justify-content: center; }
+      .catalog-cta-btns .btn { white-space: normal; }
     }
-  </style>
+
+/* --- books section (restored 2026-12-29) --- */
+/* ─── Books ─── */
+    .books { background: var(--white); }
+.books-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 24px;
+      align-items: stretch;
+    }
+.book-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+.book-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(245,166,35,0.3);
+    }
+.book-cover {
+      width: 100%;
+      aspect-ratio: 2/3;
+      object-fit: cover;
+      border-radius: var(--radius-sm);
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+.book-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 4px 12px;
+      border-radius: 50px;
+      margin-bottom: 12px;
+    }
+.book-badge-companion { background: var(--navy); color: var(--white); }
+.book-title {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.3;
+      margin-bottom: 6px;
+    }
+.book-subtitle {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.5;
+      margin-bottom: 12px;
+    }
+.book-blurb {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.65;
+      margin-bottom: 18px;
+      flex: 1;
+    }
+.book-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.02em;
+    }
+.book-link:hover { color: var(--gold-dark); }
+.book-link svg { width: 14px; height: 14px; transition: transform 0.2s; }
+.book-link:hover svg { transform: translateX(4px); }
+.books-credit {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 14px;
+    }
+.books-cta { text-align: center; margin-top: 48px; }
+.books-cta .btn {
+      background: var(--gold);
+      color: var(--navy);
+      border-color: var(--gold);
+      font-weight: 700;
+      padding: 16px 36px;
+      font-size: 1rem;
+    }
+.books-cta .btn:hover {
+      background: var(--gold-dark);
+      border-color: var(--gold-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(245,166,35,0.4);
+    }
+.books-note {
+      text-align: center;
+      max-width: 760px;
+      margin: 24px auto 0;
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+/* ─── Books: complete series + workshop (Gumroad) ─── */
+    .books-bundle {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+      gap: 32px;
+      align-items: center;
+      margin-top: 40px;
+      padding: 30px 32px;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, var(--surface) 0%, var(--white) 70%);
+      box-shadow: var(--shadow);
+    }
+.books-bundle-badge { margin-bottom: 12px; }
+.books-bundle-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+.books-bundle-blurb {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+.books-bundle-actions { display: flex; flex-direction: column; }
+.books-bundle-btn {
+      background: var(--gold);
+      color: var(--navy);
+      border-color: var(--gold);
+      font-weight: 700;
+      justify-content: center;
+      text-align: center;
+    }
+.books-bundle-btn:hover {
+      background: var(--gold-dark);
+      border-color: var(--gold-dark);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-gold);
+    }
+.books-bundle-btn svg { width: 16px; height: 16px; }
+.books-bundle-note {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-top: 14px;
+      text-align: center;
+    }
+/* ─── Books: program license ─── */
+    .books-program {
+      margin-top: 56px;
+      padding-top: 44px;
+      border-top: 1px solid var(--border);
+    }
+.books-program-head {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 32px;
+    }
+.books-program-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.25;
+      margin: 10px 0 8px;
+    }
+.books-program-sub {
+      font-size: 0.92rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    .program-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .program-tier {
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--navy);
+      border-radius: var(--radius-sm);
+      padding: 22px 24px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+    .program-tier-restock { border-left-color: var(--gold); }
+    .program-tier-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+    .program-tier-name {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+    .program-tier-price {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--gold-dark);
+      white-space: nowrap;
+    }
+    .program-tier-price small {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: var(--muted);
+      text-align: right;
+      letter-spacing: 0.04em;
+    }
+    .program-tier-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .program-tier-list li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .program-tier-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.55em;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+    .program-terms {
+      margin-top: 28px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      background: var(--white);
+    }
+    .program-terms-title {
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 800;
+      color: var(--navy);
+      padding: 14px 22px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .program-terms-row {
+      display: flex;
+      gap: 18px;
+      padding: 12px 22px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.85rem;
+    }
+    .program-terms-row:last-child { border-bottom: 0; }
+    .program-terms-key {
+      flex: 0 0 170px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .program-terms-value {
+      flex: 1;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .program-foot {
+      margin-top: 28px;
+      text-align: center;
+    }
+    .program-stamp {
+      display: inline-block;
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 800;
+      color: var(--navy);
+      border: 1px solid var(--navy);
+      border-radius: 3px;
+      padding: 5px 12px;
+    }
+    .program-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.7;
+      margin-top: 14px;
+    }
+    .program-disclaimer {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.7;
+      margin-top: 18px;
+      max-width: 760px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .program-contact {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.8;
+      margin-top: 18px;
+    }
+    .program-contact span {
+      font-weight: 600;
+      color: var(--muted);
+    }
+.books-bundle { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.books-bundle > * { min-width: 0; }
+.books-bundle-btn { white-space: normal; }
+    @media (max-width: 1024px) {
+      .books-grid { grid-template-columns: repeat(3, 1fr); }
+      .program-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 768px) {
+      .books-grid { grid-template-columns: repeat(2, 1fr); }
+      .program-terms-row { flex-direction: column; gap: 4px; }
+    }
+    @media (max-width: 480px) {
+      .books-grid { grid-template-columns: 1fr; }
+    }
+</style>
 </head>
 <body>
 
@@ -1009,13 +1392,15 @@
   <nav class="navbar" id="navbar">
     <div class="navbar-inner">
       <a href="#hero" class="nav-logo">
-        <img src="assets/diverse-logo-32.png" alt="Diverse Industries Inc." class="nav-logo-img" />
+        <img src="assets/diverse-logo-64.png" alt="Diverse Industries Inc." class="nav-logo-img" />
         <span class="nav-brand-text">DIVERSE<br>INDUSTRIES</span>
       </a>
       <div class="nav-links">
-        <a href="#services">Services</a>
+        <a href="#advisory">Consulting</a>
         <a href="#ai-tools">AI Tools</a>
-        <a href="#catalog">Catalog</a>
+        <a href="#services">Catalog</a>
+        <a href="business-plan.html">Business Plan</a>
+        <a href="#books">Books</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </div>
@@ -1028,9 +1413,11 @@
 
   <!-- Mobile menu -->
   <div class="mobile-menu" id="mobileMenu">
-    <a href="#services" onclick="closeMobile()">Services</a>
+    <a href="#advisory" onclick="closeMobile()">Consulting</a>
     <a href="#ai-tools" onclick="closeMobile()">AI Tools</a>
-    <a href="#catalog" onclick="closeMobile()">Catalog</a>
+    <a href="#services" onclick="closeMobile()">Catalog</a>
+    <a href="business-plan.html" onclick="closeMobile()">Business Plan</a>
+    <a href="#books" onclick="closeMobile()">Books</a>
     <a href="#about" onclick="closeMobile()">About</a>
     <a href="#contact" onclick="closeMobile()">Contact</a>
     <a href="#contact" class="btn btn-primary" onclick="closeMobile()">Get Started</a>
@@ -1043,40 +1430,44 @@
     <div class="hero-orb hero-orb-2"></div>
     <div class="hero-orb hero-orb-3"></div>
     <div class="container hero-content">
-      <img src="assets/diverse-logo-96.png" alt="Diverse Industries Inc." class="hero-logo-img" />
-      <div class="hero-badge">
-        <span class="hero-badge-dot"></span>
-        Atlanta, GA · Serving Clients Worldwide
-      </div>
-      <h1>We Build<br /><span class="gold">Businesses.</span><br />We Build <span class="gold">AI.</span></h1>
-      <p class="hero-sub">
-        28 apps for solo real estate agents, mortgage brokers, and small business owners. Every tool built for my own work first, then released for you. Buy once, own it forever.
-      </p>
-      <div class="hero-ctas">
-        <a href="#ai-tools" class="btn btn-primary">Explore AI Tools</a>
-        <a href="#contact" class="btn btn-outline">Work With Us</a>
-      </div>
-      <div class="hero-stats">
-        <div class="hero-stat">
-          <div class="hero-stat-value">28+</div>
-          <div class="hero-stat-label">AI Tools Built</div>
+      <div class="hero-copy">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          Atlanta, GA · Serving Clients Worldwide
         </div>
-        <div class="hero-stat">
-          <div class="hero-stat-value">5+</div>
-          <div class="hero-stat-label">App Categories</div>
+        <h1>We Build<br /><span class="gold">Businesses.</span><br />We Build <span class="gold">AI.</span></h1>
+        <p class="hero-sub">
+          Business consulting first, then the software that runs it. Strategy, AI integration, staffing, and sales &amp; marketing — scoped and quoted per engagement, delivered by the person who builds the tools. Plus 29 apps for solo real estate agents, mortgage brokers, and small business owners. Buy once, own it forever.
+        </p>
+        <div class="hero-ctas">
+          <a href="#ai-tools" class="btn btn-primary">Explore AI Tools</a>
+          <a href="#contact" class="btn btn-outline">Work With Us</a>
         </div>
-        <div class="hero-stat">
-          <div class="hero-stat-value">1</div>
-          <div class="hero-stat-label">One-Time Price</div>
+      </div>
+      <div class="hero-panel">
+        <img src="assets/diverse-logo-512.png" alt="Diverse Industries Inc." class="hero-logo-img" />
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-value">29</div>
+            <div class="hero-stat-label">Apps Built</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">7</div>
+            <div class="hero-stat-label">App Categories</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">1</div>
+            <div class="hero-stat-label">One-Time Price</div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ─── Trusted By ─── -->
+  <!-- ─── Tech Stack ─── -->
   <section class="trusted-by">
     <div class="container">
-      <p class="trusted-label">Built With · Trusted By · Powered By</p>
+      <p class="trusted-label">Built With · Powered By</p>
       <div class="trusted-logos">
         <div class="trusted-logo">
           <div class="trusted-logo-icon">
@@ -1118,13 +1509,77 @@
     </div>
   </section>
 
+  <!-- ─── Advisory: Business Consulting ─── -->
+  <section class="advisory" id="advisory">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Business Consulting</span>
+        <h2 class="section-title">Consulting is the foundation. The software is the leverage.</h2>
+        <p class="section-sub">Five services, one front door. Four advisory engagements plus the Business Finance Suite — each scoped and quoted per engagement, and delivered by the person who builds the 29 apps in the catalogue.</p>
+      </div>
+
+      <div class="advisory-grid">
+        <div class="advisory-card reveal">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <h3>Business Strategy</h3>
+          <p>A straight read on where the business stands now and what to fix first — the plan, the priorities, and what to stop doing. Delivered as a written strategy you can act on, not a list of suggestions.</p>
+          <a href="?service=strategy#contact" class="service-link">Request a scope <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="advisory-card reveal reveal-delay-1">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+          </div>
+          <h3>AI Integration</h3>
+          <p>AI applied to the work you already do — the prompt library, the intake form, the knowledge base, the follow-up sequence. Built and documented so it keeps running without anyone babysitting it.</p>
+          <a href="?service=ai#contact" class="service-link">Request a scope <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="advisory-card reveal reveal-delay-2">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Staffing &amp; Talent</h3>
+          <p>The hiring problem worked out: the role definition, where to source, the screening questions, and the follow-through. Advisory on the hire itself — candidate sourcing and placement are a separate engagement when you want them.</p>
+          <a href="?service=staffing#contact" class="service-link">Request a scope <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="advisory-card reveal reveal-delay-3">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+          </div>
+          <h3>Sales &amp; Marketing</h3>
+          <p>A campaign plan you can send: the offer, the list, the message, the cadence, the follow-up. Advised on its own, or executed for you — including outreach that complies with the CAN-SPAM rules.</p>
+          <a href="?service=marketing#contact" class="service-link">Request a scope <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+
+      <!-- fifth service: the only one with a published price -->
+      <div class="advisory-spotlight reveal">
+        <div class="advisory-spotlight-text">
+          <span class="advisory-spotlight-label">The fifth service</span>
+          <h3>Business Finance Suite</h3>
+          <p>A business-credit and funding-readiness assessment at $2,995 one time — the assessment, a roadmap of the gaps, lender access, and coaching through it. A product with a set price, not a scoped engagement.</p>
+        </div>
+        <a href="business-finance-suite.html" class="btn btn-gold">See the Business Finance Suite</a>
+      </div>
+
+      <div class="reveal" style="text-align:center;margin-top:40px;">
+        <a href="consulting.html" class="btn btn-primary">How an engagement runs →</a>
+        <a href="#services" class="btn btn-outline" style="margin-left:12px;">Browse the 29 apps</a>
+      </div>
+    </div>
+  </section>
+
   <!-- ─── Services: The Catalog ─── -->
   <section class="services" id="services">
     <div class="container">
       <div class="section-header reveal">
         <span class="section-label">The Catalog</span>
         <h2 class="section-title">Every tool built for the work you're already doing</h2>
-        <p class="section-sub">28 apps across 7 categories — built for solo real estate agents, mortgage brokers, and small business owners. Buy once, own it forever, demo free before you spend a cent.</p>
+        <p class="section-sub">29 apps across 7 categories — built for solo real estate agents, mortgage brokers, and small business owners. Buy once, own it forever, demo free before you spend a cent.</p>
       </div>
       <div class="services-grid">
         <!-- 01 AI Tool Suite -->
@@ -1133,8 +1588,8 @@
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
           </div>
           <h3>AI Tool Suite</h3>
-          <p>11 apps: prompt studios, knowledge bases, RAG tools, format generators, API hubs, and full-stack app builders. Built for anyone who lives inside ChatGPT, Claude, or local models.</p>
-          <a href="https://store.diverseindustriesinc.com/#cat-ai-tool-suite" class="service-link" target="_blank" rel="noopener">Browse 11 apps <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          <p>12 apps: prompt studios, knowledge bases, RAG tools, format generators, API hubs, and full-stack app builders. Built for anyone who lives inside ChatGPT, Claude, or local models.</p>
+          <a href="https://store.diverseindustriesinc.com/#cat-ai-tool-suite" class="service-link" target="_blank" rel="noopener">Browse 12 apps <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
         </div>
         <!-- 02 Business Suite -->
         <div class="service-card reveal reveal-delay-1">
@@ -1151,7 +1606,7 @@
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
           </div>
           <h3>Real Estate</h3>
-          <p>DealFlow CRM, DealIQ Pro broker platform, CloseConnect client portal, plus InvestorPro calculators. Built for agents, brokers, and mortgage pros who need to close.</p>
+          <p>DealIQ Pro broker platform, CloseConnect client portal, plus InvestorPro calculators. Built for agents, brokers, and mortgage pros who need to close.</p>
           <a href="https://store.diverseindustriesinc.com/#cat-real-estate" class="service-link" target="_blank" rel="noopener">Browse 3 apps <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
         </div>
         <!-- 04 Blueprints & Guides -->
@@ -1190,14 +1645,14 @@
           <p>Game-theory-optimal poker study blueprint with AI prompt generators. Sharpening decisions at the table.</p>
           <a href="https://store.diverseindustriesinc.com/#cat-gaming" class="service-link" target="_blank" rel="noopener">Browse 1 app <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
         </div>
-        <!-- 08 Free Pack -->
+        <!-- 08 Prompt Pack -->
         <div class="service-card reveal reveal-delay-3">
           <div class="service-icon">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
           </div>
-          <h3>10 Free AI Prompts</h3>
-          <p>Listing descriptions, expired-listing replies, buyer follow-ups, weekly newsletter copy. Steal them — free, no signup, no email required.</p>
-          <a href="https://diverseinc.gumroad.com/l/10-ai-prompts-real-estate" class="service-link" target="_blank" rel="noopener">Get the free pack <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          <h3>10 AI Prompts for Real Estate</h3>
+          <p>Listing descriptions, expired-listing replies, buyer follow-ups, weekly newsletter copy. $9, instant download.</p>
+          <a href="https://diverseinc.gumroad.com/l/10-ai-prompts-real-estate" class="service-link" target="_blank" rel="noopener">Get the $9 pack <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
         </div>
       </div>
     </div>
@@ -1221,7 +1676,7 @@
         <div class="step-card reveal reveal-delay-2">
           <div class="step-number">2</div>
           <h3>Buy Once</h3>
-          <p>Single apps from $19, <a href="https://diverseinc.gumroad.com/l/diverse-bundle-2026" target="_blank" rel="noopener" style="color:var(--gold);font-weight:700;text-decoration:underline;">the bundle at $297 for all 28 tools</a>. One-time payment via Gumroad, instant download, 30-day money-back guarantee.</p>
+          <p>Single apps from $29, <a href="https://diverseinc.gumroad.com/l/diverse-bundle-2026" target="_blank" rel="noopener" style="color:var(--gold);font-weight:700;text-decoration:underline;">the bundle at $297 — 25 AI tools and 13 blueprints</a>. One-time payment via Gumroad, instant download, 30-day money-back guarantee.</p>
         </div>
         <div class="step-card reveal reveal-delay-3">
           <div class="step-number">3</div>
@@ -1253,7 +1708,7 @@
           <h3>DealIQ Pro</h3>
           <p class="tool-desc">AI-powered deal analysis and dealflow management for real estate professionals.</p>
           <div class="tool-meta">
-            <span class="tool-price">From <span>$79</span> / month</span>
+            <span class="tool-price"><span>$39</span> — one-time</span>
             <a href="https://dealiq.diverseindustriesinc.com/broker" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Try Free</a>
           </div>
         </div>
@@ -1266,8 +1721,8 @@
           <h3>PromptForge Pro</h3>
           <p class="tool-desc">37-in-1 AI prompt studio for professionals. Master prompting across every use case.</p>
           <div class="tool-meta">
-            <span class="tool-price"><span>$19</span> — one-time</span>
-            <a href="https://promptforge.diverseindustriesinc.com/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Learn More</a>
+            <span class="tool-price"><span>$29</span> — one-time</span>
+            <a href="https://promptforge-seven-navy.vercel.app" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Learn More</a>
           </div>
         </div>
         <!-- DualBroker CRM -->
@@ -1277,10 +1732,10 @@
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
           </div>
           <h3>DualBroker CRM</h3>
-          <p class="tool-desc">AI-powered CRM built for real estate brokers and agents who need real results.</p>
+          <p class="tool-desc">AI-powered CRM built for real estate brokers and agents.</p>
           <div class="tool-meta">
             <span class="tool-price">Free to use</span>
-            <a href="https://crm.diverseindustriesinc.com/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open App</a>
+            <a href="https://dualbroker-crm.vercel.app" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open App</a>
           </div>
         </div>
         <!-- RAG Command Center -->
@@ -1293,7 +1748,7 @@
           <p class="tool-desc">Build and manage AI knowledge bases. Upload docs, query with natural language.</p>
           <div class="tool-meta">
             <span class="tool-price">Free to use</span>
-            <a href="https://rag-command-center.diverseindustriesinc.com/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open App</a>
+            <a href="https://rag-command-center.vercel.app" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open App</a>
           </div>
         </div>
         <!-- Financial Education Hub -->
@@ -1306,7 +1761,7 @@
           <p class="tool-desc">Courses, templates, and tools for financial literacy — from UCC filings to debt validation.</p>
           <div class="tool-meta">
             <span class="tool-price">Free to access</span>
-            <a href="https://financial-education-hub.diverseindustriesinc.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open Hub</a>
+            <a href="https://webapp-eta-brown-18.vercel.app" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open Hub</a>
           </div>
         </div>
       </div>
@@ -1316,13 +1771,13 @@
   <!-- ─── Lead Magnet ─── -->
   <section style="background: linear-gradient(135deg, #0f2a1a 0%, var(--navy) 60%); padding: var(--section-py) 0;">
     <div class="container" style="text-align:center; max-width: 680px; margin: 0 auto;">
-      <span style="display:inline-block; background:rgba(52,211,153,0.15); color:#34d399; font-size:0.72rem; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:999px; margin-bottom:14px;">Free Download</span>
+      <span style="display:inline-block; background:rgba(52,211,153,0.15); color:#34d399; font-size:0.72rem; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:999px; margin-bottom:14px;">$9 Download</span>
       <h2 style="font-size:clamp(1.5rem,3vw,2.1rem); font-weight:800; color:#fff; margin-bottom:14px; line-height:1.2;">10 AI Prompts Every Real Estate Agent Needs</h2>
-      <p style="color:rgba(255,255,255,0.65); font-size:1rem; margin-bottom:26px; line-height:1.6;">Close more deals with AI — proven prompts for listing descriptions, expired listings, buyer follow-up, and your weekly newsletter. Free, no signup required.</p>
+      <p style="color:rgba(255,255,255,0.65); font-size:1rem; margin-bottom:26px; line-height:1.6;">Close more deals with AI — 10 ready-to-use prompts for listing descriptions, expired listings, buyer follow-up, and your weekly newsletter. $9, instant download.</p>
       <a href="https://diverseinc.gumroad.com/l/10-ai-prompts-real-estate" target="_blank" rel="noopener" style="display:inline-block; background:var(--gold); color:var(--navy); font-weight:700; font-size:1rem; padding:14px 32px; border-radius:12px; text-decoration:none; transition:all 0.2s;">
-        Get the Free Prompts →
+        Get the $9 Prompts →
       </a>
-      <p style="color:rgba(255,255,255,0.35); font-size:0.78rem; margin-top:12px;">Instant download • No credit card • No email required</p>
+      <p style="color:rgba(255,255,255,0.35); font-size:0.78rem; margin-top:12px;">Instant download • One-time $9 payment • No subscription</p>
     </div>
   </section>
 
@@ -1331,7 +1786,7 @@
     <div class="container">
       <div class="catalog-cta-inner reveal">
         <span class="section-label" style="color: var(--gold);">The Full Catalog</span>
-        <h2 class="section-title" style="max-width: none;">28+ Tools and Counting</h2>
+        <h2 class="section-title" style="max-width: none;">29 Tools and Counting</h2>
         <p class="section-sub">
           Browse the complete Diverse Industries AI catalog — productivity tools, real estate apps, business automation, and more. All hosted, all live.
         </p>
@@ -1341,87 +1796,196 @@
             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </a>
           <a href="https://diverseinc.gumroad.com/l/diverse-bundle-2026" target="_blank" rel="noopener" class="btn btn-gold">
-            Get the $297 Bundle — 28 Tools
+            Get the $297 Bundle — 25 AI Tools + 13 Blueprints
             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </a>
-          <a href="https://diverseinc.gumroad.com/l/10-ai-prompts-real-estate" target="_blank" rel="noopener" class="btn btn-outline">Free AI Prompts for Real Estate</a>
+          <a href="https://diverseinc.gumroad.com/l/10-ai-prompts-real-estate" target="_blank" rel="noopener" class="btn btn-outline">10 AI Prompts for Real Estate — $9</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ─── Testimonials (Templates — replace with real quotes) ─── -->
-  <section class="testimonials" id="testimonials">
+  <!-- ─── Engagement Process ─── -->
+  <section class="engagement" id="engagement">
     <div class="container">
       <div class="section-header reveal" style="text-align:center;">
         <div class="section-divider"></div>
-        <span class="section-label">Testimonial Templates</span>
-        <h2 class="section-title">What Customers Will Be Saying</h2>
-        <p class="section-sub" style="margin:0 auto;">These are placeholder quotes based on actual product features. Swap with real customer testimonials when available — name, role, and quote text below are all editable.</p>
+        <span class="section-label">How an Engagement Runs</span>
+        <h2 class="section-title">Scoped, quoted, and delivered by one person</h2>
+        <p class="section-sub" style="margin:0 auto;">No retainers, no hourly surprise bills, and no team you never meet. The same person who scopes the work delivers it.</p>
       </div>
-      <div class="testimonials-grid">
-        <div class="testimonial-card reveal reveal-delay-1" data-template="1">
-          <div class="testimonial-stars">
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          </div>
-          <p class="testimonial-quote">"DealFlow's pipeline kanban replaced three spreadsheets I was juggling. The AI insights flag the deals that need attention before they stall — I close more in a week now than I used to in a month."</p>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">RE</div>
-            <div>
-              <div class="testimonial-name">[Customer Name]</div>
-              <div class="testimonial-role">Real Estate Broker</div>
-            </div>
-          </div>
+      <div class="engagement-grid">
+        <div class="engagement-card reveal">
+          <div class="step-number">1</div>
+          <h3>Tell us what's stuck</h3>
+          <p>One message: what you are trying to do, what is not moving, and what you have already tried.</p>
         </div>
-        <div class="testimonial-card reveal reveal-delay-2" data-template="2">
-          <div class="testimonial-stars">
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          </div>
-          <p class="testimonial-quote">"PromptForge Pro's structured templates cut my prompt-writing time in half. The categorization makes it easy to find the right starting point instead of staring at a blank box."</p>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">BC</div>
-            <div>
-              <div class="testimonial-name">[Customer Name]</div>
-              <div class="testimonial-role">Business Consultant / Founder</div>
-            </div>
-          </div>
+        <div class="engagement-card reveal reveal-delay-1">
+          <div class="step-number">2</div>
+          <h3>We scope and quote it</h3>
+          <p>A written scope — what we will do, what it costs, and how long it takes. Quoted per engagement, with no retainer.</p>
         </div>
-        <div class="testimonial-card reveal reveal-delay-3" data-template="3">
-          <div class="testimonial-stars">
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          </div>
-          <p class="testimonial-quote">"DealIQ Pro's deal analyzer and CMA tools handle what used to take me an afternoon in under ten minutes. The fact that it runs from a single file means I can use it on any laptop with zero setup."</p>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">IB</div>
-            <div>
-              <div class="testimonial-name">[Customer Name]</div>
-              <div class="testimonial-role">Independent Broker / Agent</div>
-            </div>
-          </div>
+        <div class="engagement-card reveal reveal-delay-2">
+          <div class="step-number">3</div>
+          <h3>We deliver the work</h3>
+          <p>The plan, the build, or the coaching, done by the person who does it rather than handed to someone else.</p>
+        </div>
+        <div class="engagement-card reveal reveal-delay-3">
+          <div class="step-number">4</div>
+          <h3>You keep what we build</h3>
+          <p>Anything written, built, or configured for your business is yours to keep. Tools from the catalogue are bought once, on top, with no subscription.</p>
         </div>
       </div>
-      <p style="text-align:center;margin-top:24px;font-size:.78rem;color:var(--muted);font-style:italic">[Templates — replace with verified customer quotes]</p>
     </div>
   </section>
 
   <!-- ─── About ─── -->
-  <section class="about" id="about">
+  <section class="books" id="books">
+    <div class="container">
+      <div class="section-header reveal" style="text-align:center;">
+        <div class="section-divider"></div>
+        <span class="section-label">The American System</span>
+        <h2 class="section-title">A Manual for Black Survival and Liberation</h2>
+        <p class="section-sub" style="margin:0 auto;">A four-part manual for Black men on how to navigate, survive, and ultimately dismantle the systems designed for their control.</p>
+        <p class="books-credit">Written by Anthony Watson Jr. · Published by Diverse Industries Inc.</p>
+      </div>
+      <div class="books-grid">
+        <div class="book-card reveal">
+          <img src="assets/books/the-first-24-hours.jpg" alt="Cover of THE FIRST 24 HOURS" class="book-cover" />
+          <span class="book-badge">Book One</span>
+          <h3 class="book-title">THE FIRST 24 HOURS</h3>
+          <p class="book-subtitle">Your Rights, Your Body, Your Power: A Field Manual for Encounters with Law Enforcement</p>
+          <p class="book-blurb">A field manual for the window that decides most of it: the encounter, the arrest, and the first night.</p>
+          <a href="https://www.amazon.com/dp/B0HWCQWTXN" target="_blank" rel="noopener" class="book-link">View on Amazon <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+        <div class="book-card reveal reveal-delay-1">
+          <img src="assets/books/the-long-game.jpg" alt="Cover of THE LONG GAME" class="book-cover" />
+          <span class="book-badge">Book Two</span>
+          <h3 class="book-title">THE LONG GAME</h3>
+          <p class="book-subtitle">Navigating the Courts, the System, and the Trap</p>
+          <p class="book-blurb">The map of the maze you are standing in: the players, the rooms, the weapons, and the traps.</p>
+          <a href="https://www.amazon.com/dp/B0HWD674YN" target="_blank" rel="noopener" class="book-link">View on Amazon <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+        <div class="book-card reveal reveal-delay-2">
+          <img src="assets/books/the-walls.jpg" alt="Cover of THE WALLS" class="book-cover" />
+          <span class="book-badge">Book Three</span>
+          <h3 class="book-title">THE WALLS</h3>
+          <p class="book-subtitle">A Survival Guide to Prison and the Journey Back</p>
+          <p class="book-blurb">The unwritten rules, the economy of prison labor, and the appeal nobody explains to you.</p>
+          <a href="https://www.amazon.com/dp/B0HX178178" target="_blank" rel="noopener" class="book-link">View on Amazon <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+        <div class="book-card reveal reveal-delay-3">
+          <img src="assets/books/the-come-up.jpg" alt="Cover of THE COME UP" class="book-cover" />
+          <span class="book-badge">Book Four</span>
+          <h3 class="book-title">THE COME UP</h3>
+          <p class="book-subtitle">Your Manual for Rebuilding, Restoring, and Reclaiming Your Life</p>
+          <p class="book-blurb">A practical, step-by-step guide to housing, employment, your record, your vote, and your mind.</p>
+          <a href="https://www.amazon.com/dp/B0HX1NVKM2" target="_blank" rel="noopener" class="book-link">View on Amazon <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+        <div class="book-card reveal reveal-delay-4">
+          <img src="assets/books/the-street-and-the-system.jpg" alt="Cover of THE STREET AND THE SYSTEM" class="book-cover" />
+          <span class="book-badge book-badge-companion">Companion Handbook</span>
+          <h3 class="book-title">THE STREET AND THE SYSTEM</h3>
+          <p class="book-subtitle">A Survival Handbook for Black Men</p>
+          <p class="book-blurb">The whole map in one volume: the encounter, the arrest, the courtroom, the walls, and the come up.</p>
+          <a href="https://www.amazon.com/dp/B0HX1NVKM2" target="_blank" rel="noopener" class="book-link">View on Amazon <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+      <div class="books-bundle reveal">
+        <div class="books-bundle-main">
+          <span class="book-badge books-bundle-badge">Complete Series + Workshop</span>
+          <h3 class="books-bundle-title">THE AMERICAN SYSTEM - Complete Series + Workshop</h3>
+          <p class="books-bundle-blurb">All five volumes in one download: the EPUB and the print-ready 6x9 interior PDF for each volume, plus the 8-session workshop. $69.99.</p>
+        </div>
+        <div class="books-bundle-actions">
+          <a href="https://diverseinc.gumroad.com/l/phetr" target="_blank" rel="noopener" class="btn books-bundle-btn">Get the Complete Series + Workshop <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          <p class="books-bundle-note">A direct download by Gumroad. The Amazon links above are still there for anyone who wants a single volume.</p>
+        </div>
+      </div>
+      <div class="books-cta reveal">
+        <a href="https://www.amazon.com/dp/B0HX1NVKM2" target="_blank" rel="noopener" class="btn">View the Series on Amazon <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+      <p class="books-note">These books are legal information and practical guidance — not legal advice, and nothing in them promises you an outcome. Every chapter ends with a Pocket Card: the exact words to say out loud.</p>
+      <div class="books-program reveal">
+        <div class="books-program-head">
+          <span class="section-label">Program License</span>
+          <h3 class="books-program-title">Program licensing for organizations</h3>
+          <p class="books-program-sub">For organizations that print the volumes themselves and run the 8-session workshop with their own staff.</p>
+        </div>
+        <div class="program-grid">
+          <div class="program-tier">
+            <div class="program-tier-head">
+              <span class="program-tier-name">Program Starter</span>
+              <span class="program-tier-price">$750<small>one-time</small></span>
+            </div>
+            <ul class="program-tier-list">
+            <li>25 print-ready copies (5 volumes × 5) — reprintable by your organization indefinitely</li>
+            <li>Digital files of all five volumes</li>
+            <li>Facilitator license for the 8-session workshop</li>
+            <li>One staff orientation call (60 min)</li>
+            </ul>
+          </div>
+          <div class="program-tier">
+            <div class="program-tier-head">
+              <span class="program-tier-name">Program Plus</span>
+              <span class="program-tier-price">$1,500<small>one-time</small></span>
+            </div>
+            <ul class="program-tier-list">
+            <li>60 print-ready copies — reprintable indefinitely</li>
+            <li>Everything in Program Starter</li>
+            <li>One facilitated workshop session, delivered live (virtual) for up to 25 participants</li>
+            <li>Printable participant workbook and Pocket Card deck</li>
+            </ul>
+          </div>
+          <div class="program-tier">
+            <div class="program-tier-head">
+              <span class="program-tier-name">Program Full</span>
+              <span class="program-tier-price">$2,500<small>one-time</small></span>
+            </div>
+            <ul class="program-tier-list">
+            <li>120 print-ready copies — reprintable indefinitely</li>
+            <li>Everything in Program Plus</li>
+            <li>Two facilitated workshop sessions plus staff training on delivery</li>
+            <li>Co-branded covers on your copies</li>
+            <li>Six-month check-in with your program lead</li>
+            </ul>
+          </div>
+          <div class="program-tier program-tier-restock">
+            <div class="program-tier-head">
+              <span class="program-tier-name">Restock a single title</span>
+              <span class="program-tier-price">$9.99<small>each · $7.50 at 50+</small></span>
+            </div>
+            <ul class="program-tier-list">
+            <li>Single volume, print-ready file</li>
+            <li>No license, no minimum order</li>
+            </ul>
+          </div>
+        </div>
+        <div class="program-terms">
+          <h4 class="program-terms-title">Delivery &amp; terms</h4>
+          <dl>
+            <div class="program-terms-row"><dt class="program-terms-key">Format</dt><dd class="program-terms-value">Print-ready interior PDFs (6×9, bleed, black-and-white) + e-book files</dd></div>
+            <div class="program-terms-row"><dt class="program-terms-key">Delivery</dt><dd class="program-terms-value">By download link, within 24 hours of payment</dd></div>
+            <div class="program-terms-row"><dt class="program-terms-key">Payment</dt><dd class="program-terms-value">Invoice on acceptance; orders over $1,000 reserve on 50% deposit</dd></div>
+            <div class="program-terms-row"><dt class="program-terms-key">Reprinting</dt><dd class="program-terms-value">No per-copy fee, for the life of the program</dd></div>
+            <div class="program-terms-row"><dt class="program-terms-key">License</dt><dd class="program-terms-value">Organization-wide, for staff and participants. No resale of the files.</dd></div>
+          </dl>
+        </div>
+        <div class="program-foot">
+          <span class="program-stamp">Pricing shown is a starting offer</span>
+          <p class="program-note">Ask about nonprofit pricing, partial grants, and multi-year agreements. Every program tier can be adjusted to your enrollment count.</p>
+          <p class="program-disclaimer">These volumes are legal information and practical guidance. They are not legal advice, they do not create an attorney-client relationship, and nothing in them promises any outcome.</p>
+          <p class="program-contact">Anthony Watson Jr. · Diverse Industries Inc<br /><span>+1 (678) 444-4192 · support@diverseinc.net · www.diverseindustriesinc.com</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section class="about" id="about">
     <div class="container">
       <div class="about-grid">
         <div class="about-narrative reveal">
-          <img src="assets/diverse-logo-64.png" alt="Diverse Industries Inc." class="about-logo-img" />
+          <img src="assets/diverse-logo-96.png" alt="Diverse Industries Inc." class="about-logo-img" />
           <span class="section-label">About Us</span>
           <h2 class="section-title">Built for Businesses That Want to Move</h2>
           <p>
@@ -1431,16 +1995,19 @@
             I'm <strong>Anthony Watson</strong>, I run the company solo out of Atlanta, and every app in the catalog is something I built for my own work first before I ever sold it.
           </p>
           <p>
-            28 apps, all running, all free to demo before you spend a cent. Buy once, own it, use it as long as you want.
+            29 apps, all running, all free to demo before you spend a cent. Buy once, own it, use it as long as you want.
+          </p>
+          <p>
+            The advisory practice is the front door. I work with solo real estate agents, mortgage brokers, and small business owners on strategy, AI integration, hiring, and sales and marketing — scoped per engagement — and the catalogue is the software layer that comes with it.
           </p>
         </div>
         <div class="about-stats reveal reveal-delay-2">
           <div class="about-stat-card">
-            <div class="about-stat-value">28+</div>
-            <div class="about-stat-label">AI Tools in Catalog</div>
+            <div class="about-stat-value">29</div>
+            <div class="about-stat-label">Apps in Catalog</div>
           </div>
           <div class="about-stat-card">
-            <div class="about-stat-value">5+</div>
+            <div class="about-stat-value">7</div>
             <div class="about-stat-label">App Categories</div>
           </div>
           <div class="about-stat-card">
@@ -1462,7 +2029,7 @@
       <div class="section-header reveal">
         <span class="section-label">Contact</span>
         <h2 class="section-title">Let's Work Together</h2>
-        <p class="section-sub">Ready to grow your business or explore our AI tools? Get in touch — we respond within 24 hours.</p>
+        <p class="section-sub">Ready to grow your business or explore our AI tools? Get in touch — we respond within 24 hours, Monday through Friday.</p>
       </div>
       <div class="contact-grid">
         <div class="reveal">
@@ -1481,15 +2048,11 @@
               <label for="service">Service Interest</label>
               <select id="service" name="service">
                 <option value="">— Select a service —</option>
-                <option value="Finance">Finance</option>
-                <option value="Vision">Vision</option>
-                <option value="Strategy">Strategy</option>
-                <option value="Leadership">Leadership</option>
-                <option value="Customer">Customer</option>
-                <option value="Marketing">Marketing</option>
-                <option value="Digital">Digital</option>
-                <option value="Supply Chain">Supply Chain</option>
-                <option value="AI Tools">AI Tools</option>
+                <option value="Business Strategy">Business Strategy</option>
+                <option value="AI Integration">AI Integration</option>
+                <option value="Staffing &amp; Talent">Staffing &amp; Talent</option>
+                <option value="Sales &amp; Marketing">Sales &amp; Marketing</option>
+                <option value="Business Finance Suite">Business Finance Suite</option>
                 <option value="Other">Other</option>
               </select>
             </div>
@@ -1505,7 +2068,7 @@
           </form>
           <div class="form-success" id="formSuccess">
             <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin:0 auto 12px"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
-            Message sent! We'll be in touch within 24 hours.
+            Message sent! We'll be in touch within 24 hours, Monday through Friday.
           </div>
         </div>
         <div class="contact-info-cards reveal reveal-delay-2">
@@ -1555,8 +2118,11 @@
     <div class="container">
       <div class="footer-main">
         <div class="footer-brand">
-          <img src="assets/diverse-logo-wide.png" alt="Diverse Industries Inc." class="footer-logo-img" />
-          <p>Software &amp; AI tools for solo operators. 28 apps, all buy-once, all free to demo. Built in Atlanta.</p>
+          <div class="footer-brand-lockup">
+            <img src="assets/diverse-logo-512.png" alt="Diverse Industries Inc." class="footer-logo-img" />
+            <span class="footer-brand-text">DIVERSE INDUSTRIES</span>
+          </div>
+          <p>Business consulting and the software that runs it. 29 apps, all buy-once, all free to demo. Built in Atlanta.</p>
           <div class="footer-social">
             <a href="https://www.facebook.com/diverseinc.net" target="_blank" rel="noopener" aria-label="Facebook">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
@@ -1570,7 +2136,7 @@
             <a href="https://www.youtube.com/channel/UC4eXImv7aElpcC0tqOIzQQA" target="_blank" rel="noopener" aria-label="YouTube">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
             </a>
-            <a href="http://www.linkedin.com/in/awatsondiverseindustriesinc" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <a href="https://www.linkedin.com/in/awatsondiverseindustriesinc" target="_blank" rel="noopener" aria-label="LinkedIn">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
             </a>
           </div>
@@ -1582,21 +2148,26 @@
             <li><a href="?service=ai#contact">AI Integration</a></li>
             <li><a href="?service=staffing#contact">Staffing &amp; Talent</a></li>
             <li><a href="?service=marketing#contact">Sales &amp; Marketing</a></li>
+            <li><a href="?service=funding#contact">Business Finance Suite</a></li>
+            <li><a href="business-finance-suite.html">Business Finance Suite Offer</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>AI Tools</h4>
           <ul>
             <li><a href="https://dealiq.diverseindustriesinc.com/broker" target="_blank" rel="noopener">DealIQ Pro</a></li>
-            <li><a href="https://promptforge.diverseindustriesinc.com/" target="_blank" rel="noopener">PromptForge Pro</a></li>
-            <li><a href="https://crm.diverseindustriesinc.com" target="_blank" rel="noopener">DualBroker CRM</a></li>
-            <li><a href="https://rag-command-center.diverseindustriesinc.com" target="_blank" rel="noopener">RAG Command Center</a></li>
+            <li><a href="https://promptforge-seven-navy.vercel.app" target="_blank" rel="noopener">PromptForge Pro</a></li>
+            <li><a href="https://dualbroker-crm.vercel.app" target="_blank" rel="noopener">DualBroker CRM</a></li>
+            <li><a href="https://rag-command-center.vercel.app" target="_blank" rel="noopener">RAG Command Center</a></li>
             <li><a href="https://store.diverseindustriesinc.com" target="_blank" rel="noopener">Full Catalog →</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Company</h4>
           <ul>
+            <li><a href="consulting.html">Consulting</a></li>
+            <li><a href="#books">Books</a></li>
+            <li><a href="business-plan.html">Business Plan</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#contact">Contact</a></li>
             <li><a href="https://store.diverseindustriesinc.com">AI Catalog</a></li>
@@ -1676,8 +2247,12 @@
     if (svc) {
       const sel = document.getElementById('service');
       const opts = sel.options;
+      const key = svc.toLowerCase();
+      // Slug aliases for services whose URL slug differs from the option value
+      const aliases = { strategy: 'Business Strategy', ai: 'AI Integration', staffing: 'Staffing & Talent', marketing: 'Sales & Marketing', funding: 'Business Finance Suite' };
+      const target = (aliases[key] || key).toLowerCase();
       for (let i = 0; i < opts.length; i++) {
-        if (opts[i].value.toLowerCase() === svc.toLowerCase()) {
+        if (opts[i].value.toLowerCase() === target) {
           sel.selectedIndex = i; break;
         }
       }

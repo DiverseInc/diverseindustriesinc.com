@@ -3,137 +3,1659 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terms & Conditions — Diverse Industries Inc.</title>
-  <link rel="canonical" href="https://diverseindustriesinc.com/terms" />
-  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+  <title>Terms of Use — Diverse Industries Inc.</title>
+  <meta name="description" content="The Terms of Use for Diverse Industries Inc.: the app catalogue, the Business Finance Suite, advisory services, books, licensing, refunds, acceptable use, and the law that applies. Last updated December 29, 2026." />
+  <meta property="og:title" content="Terms of Use — Diverse Industries Inc." />
+  <meta property="og:description" content="The terms that govern your use of the Diverse Industries Inc. website, app catalogue, Business Finance Suite, advisory services, and books." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.diverseindustriesinc.com/terms.html" />
+  <link rel="canonical" href="https://www.diverseindustriesinc.com/terms.html" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/diverse-logo-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/diverse-logo-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/diverse-logo-180.png" />
+  <meta property="og:image" content="https://www.diverseindustriesinc.com/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://www.diverseindustriesinc.com/assets/og-image.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5TBN3N8VEQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5TBN3N8VEQ');
+  </script>
   <style>
+/* ─── Reset & Base ─── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Inter', sans-serif; color: #1A1A2E; background: #fff; line-height: 1.7; font-size: 16px; }
-    a { color: #F5A623; text-decoration: none; }
-    a:hover { color: #d4911e; text-decoration: underline; }
-    .nav-back { background: #0A2540; padding: 14px 24px; }
-    .nav-back a { color: rgba(255,255,255,0.85); font-size: 0.9rem; font-weight: 500; }
-    .nav-back a:hover { color: #F5A623; text-decoration: none; }
-    .container { max-width: 780px; margin: 0 auto; padding: 64px 24px 96px; }
-    .page-title { font-size: 2.5rem; font-weight: 800; color: #0A2540; margin-bottom: 8px; }
-    .page-date { color: #6B7280; font-size: 0.875rem; margin-bottom: 48px; }
-    .toc { background: #F8F9FC; border: 1px solid #E5E7EB; border-radius: 12px; padding: 24px 28px; margin-bottom: 48px; }
-    .toc h2 { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #F5A623; margin-bottom: 12px; }
-    .toc ol { padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
-    .toc li a { color: #0A2540; font-weight: 500; font-size: 0.925rem; }
-    h2 { font-size: 1.4rem; font-weight: 700; color: #0A2540; margin: 48px 0 16px; }
-    h3 { font-size: 1.1rem; font-weight: 600; color: #0A2540; margin: 28px 0 10px; }
-    p { color: #4B5563; margin-bottom: 14px; }
-    ul, ol { padding-left: 24px; margin-bottom: 14px; color: #4B5563; }
-    li { margin-bottom: 6px; }
-    strong { color: #0A2540; }
-    .contact-box { background: #0A2540; color: #fff; border-radius: 12px; padding: 24px 28px; margin-top: 48px; }
-    .contact-box h3 { color: #F5A623; margin-top: 0; }
-    .contact-box p { color: rgba(255,255,255,0.8); margin-bottom: 8px; }
-    .contact-box a { color: #F5A623; }
+    :root {
+      --navy:       #0A2540;
+      --navy-mid:   #0f3460;
+      --navy-light: #1a4a7a;
+      --gold:       #F5A623;
+      --gold-dark:  #d4911e;
+      --gold-light: #ffc857;
+      --white:      #ffffff;
+      --surface:    #F4F6FB;
+      --text:       #1A1A2E;
+      --muted:      #64748B;
+      --border:     #E2E8F0;
+      --radius:     16px;
+      --radius-sm:  10px;
+      --shadow:     0 2px 16px rgba(10,37,64,0.06);
+      --shadow-md:   0 8px 32px rgba(10,37,64,0.10);
+      --shadow-lg:   0 20px 60px rgba(10,37,64,0.14);
+      --shadow-gold: 0 8px 32px rgba(245,166,35,0.25);
+      --max-w:       1200px;
+      --section-py:  96px;
+      --nav-h:       72px;
+    }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+
+    /* ─── Utilities ─── */
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+    .section-label {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+    .section-sub {
+      font-size: 1.05rem;
+      color: var(--muted);
+      max-width: 560px;
+      line-height: 1.7;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    /* ─── Buttons ─── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: all 0.2s ease;
+      font-family: 'Inter', sans-serif;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: var(--navy);
+      border-color: var(--gold);
+    }
+    .btn-primary:hover { background: var(--gold-dark); border-color: var(--gold-dark); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(245,166,35,0.35); }
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border-color: rgba(255,255,255,0.6);
+    }
+    .btn-outline:hover { background: rgba(255,255,255,0.1); border-color: var(--white); transform: translateY(-2px); }
+    .btn-outline-navy {
+      background: transparent;
+      color: var(--navy);
+      border-color: var(--navy);
+    }
+    .btn-outline-navy:hover { background: var(--navy); color: var(--white); transform: translateY(-2px); }
+    .btn-sm { padding: 10px 20px; font-size: 0.875rem; }
+
+    /* ─── Navbar ─── */
+    .navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      padding: 0 24px;
+      background: rgba(10,37,64,0.75);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      box-shadow: 0 4px 24px rgba(10,37,64,0.2);
+    }
+    .navbar.scrolled {
+      box-shadow: 0 4px 32px rgba(10,37,64,0.35);
+    }
+    .navbar-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: var(--nav-h);
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      line-height: 1;
+    }
+    .nav-logo-img {
+      height: 36px;
+      width: auto;
+      flex-shrink: 0;
+    }
+    .nav-brand-text {
+      font-size: 0.7rem;
+      font-weight: 800;
+      color: rgba(255,255,255,0.9);
+      letter-spacing: 0.08em;
+      line-height: 1.3;
+      margin-left: 10px;
+      white-space: nowrap;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+    }
+    .nav-links a {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: rgba(255,255,255,0.8);
+      padding: 6px 16px;
+      border-radius: 6px;
+      position: relative;
+      transition: color 0.2s;
+      letter-spacing: 0.01em;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 2px; left: 16px; right: 16px;
+      height: 1.5px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transition: transform 0.2s ease;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-links a:hover::after { transform: scaleX(1); }
+    .nav-cta {
+      margin-left: 16px;
+      display: inline-flex;
+      align-items: center;
+      background: var(--gold);
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 10px 24px;
+      border-radius: 50px;
+      letter-spacing: 0.01em;
+      transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
+    }
+    .nav-cta:hover { background: var(--gold-dark); box-shadow: 0 4px 16px rgba(245,166,35,0.35); transform: translateY(-1px); }
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 8px;
+      background: none;
+      border: none;
+    }
+    .hamburger span {
+      width: 22px;
+      height: 2px;
+      background: var(--white);
+      border-radius: 2px;
+    }
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: var(--navy);
+      z-index: 999;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--white);
+      padding: 12px 24px;
+      border-radius: 8px;
+    }
+    .mobile-menu a:hover { color: var(--gold); }
+    .mobile-menu .btn { margin-top: 16px; }
+
+    /* ─── Hero ─── */
+    .hero {
+      min-height: 100vh;
+      background: var(--navy);
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+    /* Animated grid overlay */
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+    }
+    /* Floating orb shapes */
+    .hero-orb {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      filter: blur(60px);
+    }
+    .hero-orb-1 {
+      width: 500px; height: 500px;
+      top: -150px; right: -80px;
+      background: radial-gradient(circle, rgba(245,166,35,0.15) 0%, transparent 70%);
+      animation: orbFloat1 8s ease-in-out infinite;
+    }
+    .hero-orb-2 {
+      width: 400px; height: 400px;
+      bottom: -100px; left: -100px;
+      background: radial-gradient(circle, rgba(26,74,122,0.8) 0%, transparent 70%);
+      animation: orbFloat2 10s ease-in-out infinite;
+    }
+    .hero-orb-3 {
+      width: 200px; height: 200px;
+      top: 40%; left: 55%;
+      background: radial-gradient(circle, rgba(245,166,35,0.08) 0%, transparent 70%);
+      animation: orbFloat3 6s ease-in-out infinite;
+    }
+    @keyframes orbFloat1 {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(30px) scale(1.05); }
+    }
+    @keyframes orbFloat2 {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-25px) scale(1.08); }
+    }
+    @keyframes orbFloat3 {
+      0%, 100% { transform: translate(0, 0); }
+      33% { transform: translate(20px, -15px); }
+      66% { transform: translate(-10px, 10px); }
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 140px 0 80px;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(245,166,35,0.1);
+      border: 1px solid rgba(245,166,35,0.2);
+      color: var(--gold);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 50px;
+      margin-bottom: 28px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .hero-badge-dot {
+      width: 6px; height: 6px;
+      background: var(--gold);
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+      flex-shrink: 0;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.4); }
+    }
+    .hero h1 {
+      font-size: clamp(3.2rem, 7.5vw, 6rem);
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.0;
+      margin-bottom: 28px;
+      max-width: 820px;
+      letter-spacing: -0.03em;
+    }
+    .hero h1 .gold {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-sub {
+      font-size: clamp(1.05rem, 2vw, 1.2rem);
+      color: rgba(255,255,255,0.55);
+      max-width: 520px;
+      line-height: 1.75;
+      margin-bottom: 40px;
+      font-weight: 400;
+    }
+    .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+    .hero-ctas .btn { font-size: 0.95rem; padding: 14px 30px; font-weight: 700; border-radius: 50px; }
+    .hero-ctas .btn-primary {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      border: none;
+      color: var(--navy);
+      box-shadow: 0 4px 24px rgba(245,166,35,0.3);
+    }
+    .hero-ctas .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(245,166,35,0.4);
+    }
+    .hero-ctas .btn-outline {
+      background: rgba(255,255,255,0.07);
+      border: 1.5px solid rgba(255,255,255,0.2);
+      color: rgba(255,255,255,0.85);
+      backdrop-filter: blur(8px);
+    }
+    .hero-ctas .btn-outline:hover { background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.35); transform: translateY(-2px); }
+    .hero-stats {
+      display: flex;
+      gap: 56px;
+      margin-top: 64px;
+      padding-top: 36px;
+      border-top: 1px solid rgba(255,255,255,0.07);
+    }
+    .hero-stat-value {
+      font-size: 2rem;
+      font-weight: 900;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+    .hero-stat-label {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.4);
+      margin-top: 6px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    /* ─── Section base ─── */
+    section { padding: var(--section-py) 0; }
+    .section-header { margin-bottom: 56px; }
+
+
+
+    /* ─── Trusted By strip ─── */
+    .trusted-by {
+      background: var(--white);
+      padding: 48px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .trusted-label {
+      text-align: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+    .trusted-logos {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+    .trusted-logo {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      opacity: 0.45;
+      transition: opacity 0.2s;
+    }
+    .trusted-logo:hover { opacity: 0.75; }
+    .trusted-logo-icon {
+      width: 48px; height: 48px;
+      background: var(--surface);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--border);
+    }
+    .trusted-logo-icon svg { width: 24px; height: 24px; color: var(--navy); }
+    .trusted-logo-name {
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+    }
+
+    /* ─── How It Works ─── */
+    .how-it-works { background: var(--white); }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+      position: relative;
+    }
+    .steps-grid::before {
+      content: '';
+      position: absolute;
+      top: 32px;
+      left: calc(16.67% + 20px);
+      right: calc(16.67% + 20px);
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), var(--navy));
+      opacity: 0.25;
+    }
+    .step-card {
+      text-align: center;
+      padding: 0 16px;
+    }
+    .step-number {
+      width: 64px; height: 64px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: var(--navy);
+      font-size: 1.5rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      box-shadow: 0 4px 20px rgba(245,166,35,0.3);
+      position: relative;
+      z-index: 1;
+    }
+    .step-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .step-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    /* ─── Testimonials ─── */
+    .testimonials { background: var(--surface); }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .testimonial-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 32px;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .testimonial-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .testimonial-stars {
+      display: flex;
+      gap: 3px;
+    }
+    .testimonial-stars svg { width: 16px; height: 16px; fill: var(--gold); }
+    .testimonial-quote {
+      font-size: 0.95rem;
+      color: var(--text);
+      line-height: 1.7;
+      flex: 1;
+      font-style: italic;
+    }
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    .testimonial-avatar {
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      font-size: 1rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .testimonial-name {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .testimonial-role {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    /* ─── Count-up animation ─── */
+    .count-up { transition: color 0.3s; }
+    .about-stat-card.counting .about-stat-value { animation: countFlash 0.3s ease; }
+    @keyframes countFlash {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+    }
+
+    /* ─── Catalog CTA (upgraded) ─── */
+    .catalog-cta-inner {
+      border: 2px solid rgba(245,166,35,0.25);
+      border-radius: 24px;
+      padding: 64px 48px;
+      position: relative;
+      overflow: hidden;
+    }
+    .catalog-cta-inner::before {
+      content: '';
+      position: absolute;
+      inset: -2px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, var(--gold), transparent 50%, var(--gold));
+      z-index: 0;
+      opacity: 0.15;
+      animation: borderGlow 4s ease-in-out infinite;
+    }
+    @keyframes borderGlow {
+      0%, 100% { opacity: 0.15; }
+      50% { opacity: 0.3; }
+    }
+    .catalog-cta-inner > * { position: relative; z-index: 1; }
+    .catalog-cta .section-sub { max-width: 640px; }
+
+    /* ─── Section divider ─── */
+    .section-divider {
+      width: 48px;
+      height: 4px;
+      background: linear-gradient(90deg, var(--gold), var(--navy));
+      border-radius: 2px;
+      margin: 0 auto 16px;
+    }
+
+    /* ─── Services (Start-Ups A-Z) ─── */
+    .services { background: var(--surface); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      cursor: default;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--navy));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(245,166,35,0.3);
+    }
+    .service-card:hover::after { transform: scaleX(1); }
+    .service-icon {
+      width: 48px; height: 48px;
+      background: rgba(245,166,35,0.1);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+      color: var(--gold);
+      transition: background 0.2s, color 0.2s;
+    }
+    .service-card:hover .service-icon { background: var(--gold); color: var(--white); }
+    .service-icon svg { width: 22px; height: 22px; stroke-width: 1.8; }
+    .service-card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+    .service-card p {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.65;
+      margin-bottom: 16px;
+    }
+    .service-card .service-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.02em;
+    }
+    .service-card .service-link svg { width: 14px; height: 14px; transition: transform 0.2s; }
+    .service-card:hover .service-link svg { transform: translateX(4px); }
+
+    /* ─── AI Tools ─── */
+    .ai-tools { background: var(--white); }
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    .tool-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      background: var(--white);
+      display: flex;
+      flex-direction: column;
+    }
+    .tool-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+    .tool-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--navy), var(--gold));
+    }
+    .tool-badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 3px 10px;
+      border-radius: 50px;
+      margin-bottom: 16px;
+      width: fit-content;
+    }
+    .tool-card-icon {
+      width: 64px; height: 64px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      background: linear-gradient(135deg, rgba(10,37,64,0.08), rgba(10,37,64,0.04));
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .tool-card-icon svg { width: 30px; height: 30px; color: var(--navy); }
+    .tool-card h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .tool-card .tool-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.65;
+      margin-bottom: 20px;
+      flex: 1;
+    }
+    .tool-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .tool-price {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .tool-price span { font-weight: 400; color: var(--muted); font-size: 0.8rem; }
+
+    /* ─── Catalog CTA ─── */
+    .catalog-cta {
+      background: var(--navy);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .catalog-cta::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 70% 80% at 50% 50%, rgba(245,166,35,0.1) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .catalog-cta .section-title { color: var(--white); }
+    .catalog-cta .section-sub { color: rgba(255,255,255,0.65); margin: 0 auto 32px; }
+    .catalog-cta-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .catalog-cta .btn-gold { background: var(--gold); color: var(--navy); font-weight: 700; padding: 16px 36px; font-size: 1rem; }
+    .catalog-cta .btn-gold:hover { background: var(--gold-dark); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(245,166,35,0.4); }
+
+    /* ─── About ─── */
+    .about { background: var(--surface); }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .about-narrative p {
+      font-size: 1rem;
+      color: var(--muted);
+      line-height: 1.8;
+      margin-bottom: 16px;
+    }
+    .about-narrative p:last-child { margin-bottom: 0; }
+    .about-narrative strong { color: var(--navy); }
+    .about-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .about-stat-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 28px;
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+    .about-stat-value {
+      font-size: 2.25rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1;
+    }
+    .about-stat-label {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 6px;
+      line-height: 1.4;
+    }
+
+    /* ─── Contact ─── */
+    .contact { background: var(--white); }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+    .contact-form { display: flex; flex-direction: column; gap: 20px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+    .form-group label {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      padding: 12px 16px;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background: var(--white);
+      transition: border-color 0.2s;
+      outline: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus { border-color: var(--gold); }
+    .form-group textarea { resize: vertical; min-height: 120px; }
+    .form-group .field-error { font-size: 0.8rem; color: #e53e3e; display: none; }
+    .form-group.error input,
+    .form-group.error select,
+    .form-group.error textarea { border-color: #e53e3e; }
+    .form-group.error .field-error { display: block; }
+    .form-success {
+      display: none;
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      border-radius: var(--radius);
+      padding: 24px;
+      color: #059669;
+      font-weight: 600;
+      text-align: center;
+    }
+    .form-success.show { display: block; }
+    .contact-info-cards { display: flex; flex-direction: column; gap: 20px; margin-top: 8px; }
+    .contact-card {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      border: 1px solid var(--border);
+    }
+    .contact-card-icon {
+      width: 44px; height: 44px;
+      background: rgba(10,37,64,0.08);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--navy);
+      flex-shrink: 0;
+    }
+    .contact-card-icon svg { width: 20px; height: 20px; }
+    .contact-card-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+    .contact-card-value {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.5;
+    }
+    .contact-card-value a:hover { color: var(--gold); }
+
+    /* ─── Footer ─── */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.7);
+      padding: 56px 0 32px;
+    }
+    .footer-main {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .footer-brand .nav-logo-main { color: var(--white); font-size: 1.15rem; }
+    .footer-brand .nav-logo-sub { color: rgba(255,255,255,0.5); }
+    .footer-brand p { margin-top: 16px; font-size: 0.875rem; line-height: 1.7; }
+    .footer-logo-img { height: 40px; width: auto; flex-shrink: 0; }
+    /* Footer brand lockup: vector mark + live wordmark */
+    .footer-brand-lockup { display: flex; align-items: center; gap: 12px; margin-bottom: 4px; }
+    .footer-brand-text {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: 0.08em;
+      line-height: 1.3;
+      white-space: nowrap;
+    }
+    .hero-logo-img { height: 96px; width: auto; margin: 0 auto 18px; display: block; filter: drop-shadow(0 8px 24px rgba(0,0,0,0.35)); }
+    .about-logo-img { height: 64px; width: auto; margin-bottom: 18px; display: block; filter: drop-shadow(0 4px 12px rgba(10,37,64,0.22)); }
+    .footer-col h4 {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--white);
+      margin-bottom: 16px;
+    }
+    .footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul a { font-size: 0.875rem; transition: color 0.2s; }
+    .footer-col ul a:hover { color: var(--gold); }
+    .footer-social { display: flex; gap: 12px; margin-top: 4px; }
+    .footer-social a {
+      width: 36px; height: 36px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.7);
+      transition: background 0.2s, color 0.2s;
+    }
+    .footer-social a:hover { background: var(--gold); color: var(--navy); }
+    .footer-social svg { width: 16px; height: 16px; }
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 28px;
+      font-size: 0.8rem;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .footer-legal { display: flex; gap: 24px; }
+    .footer-legal a:hover { color: var(--white); }
+
+
+
+    /* ─── Scrollbar ─── */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--surface); }
+    ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+
+    /* ─── Scroll-reveal stagger ─── */
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* ─── Responsive updates ─── */
+    @media (max-width: 1024px) {
+      :root { --section-py: 80px; }
+      .footer-main { grid-template-columns: 1fr 1fr; }
+      .testimonials-grid { grid-template-columns: 1fr 1fr; }
+      .steps-grid::before { display: none; }
+    }
+    @media (max-width: 768px) {
+      :root { --section-py: 64px; }
+      .nav-links, .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      .hero-stats { gap: 24px; flex-wrap: wrap; }
+      .hero-stat-value { font-size: 1.5rem; }
+      .services-grid, .tools-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; }
+      .about-stats { grid-template-columns: 1fr 1fr; }
+      .footer-main { grid-template-columns: 1fr; gap: 32px; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .steps-grid { grid-template-columns: 1fr; gap: 32px; }
+      .steps-grid::before { display: none; }
+      .trusted-logos { gap: 24px; }
+      .lead-form { flex-direction: column; }
+      .catalog-cta-inner { padding: 40px 24px; }
+    }
+    @media (max-width: 480px) {
+      .hero-ctas { flex-direction: column; }
+      .hero-ctas .btn { width: 100%; justify-content: center; }
+      .catalog-cta-btns { flex-direction: column; align-items: center; }
+      .catalog-cta-btns .btn { width: 100%; justify-content: center; }
+    }
+
+/* --- books section (restored 2026-12-29) --- */
+/* ─── Books ─── */
+    .books { background: var(--white); }
+.books-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 24px;
+      align-items: stretch;
+    }
+.book-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+.book-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(245,166,35,0.3);
+    }
+.book-cover {
+      width: 100%;
+      aspect-ratio: 2/3;
+      object-fit: cover;
+      border-radius: var(--radius-sm);
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+.book-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 4px 12px;
+      border-radius: 50px;
+      margin-bottom: 12px;
+    }
+.book-badge-companion { background: var(--navy); color: var(--white); }
+.book-title {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.3;
+      margin-bottom: 6px;
+    }
+.book-subtitle {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.5;
+      margin-bottom: 12px;
+    }
+.book-blurb {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.65;
+      margin-bottom: 18px;
+      flex: 1;
+    }
+.book-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.02em;
+    }
+.book-link:hover { color: var(--gold-dark); }
+.book-link svg { width: 14px; height: 14px; transition: transform 0.2s; }
+.book-link:hover svg { transform: translateX(4px); }
+.books-credit {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 14px;
+    }
+.books-cta { text-align: center; margin-top: 48px; }
+.books-cta .btn {
+      background: var(--gold);
+      color: var(--navy);
+      border-color: var(--gold);
+      font-weight: 700;
+      padding: 16px 36px;
+      font-size: 1rem;
+    }
+.books-cta .btn:hover {
+      background: var(--gold-dark);
+      border-color: var(--gold-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(245,166,35,0.4);
+    }
+.books-note {
+      text-align: center;
+      max-width: 760px;
+      margin: 24px auto 0;
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+/* ─── Books: complete series + workshop (Gumroad) ─── */
+    .books-bundle {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+      gap: 32px;
+      align-items: center;
+      margin-top: 40px;
+      padding: 30px 32px;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, var(--surface) 0%, var(--white) 70%);
+      box-shadow: var(--shadow);
+    }
+.books-bundle-badge { margin-bottom: 12px; }
+.books-bundle-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+.books-bundle-blurb {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+.books-bundle-actions { display: flex; flex-direction: column; }
+.books-bundle-btn {
+      background: var(--gold);
+      color: var(--navy);
+      border-color: var(--gold);
+      font-weight: 700;
+      justify-content: center;
+      text-align: center;
+    }
+.books-bundle-btn:hover {
+      background: var(--gold-dark);
+      border-color: var(--gold-dark);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-gold);
+    }
+.books-bundle-btn svg { width: 16px; height: 16px; }
+.books-bundle-note {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-top: 14px;
+      text-align: center;
+    }
+/* ─── Books: program license ─── */
+    .books-program {
+      margin-top: 56px;
+      padding-top: 44px;
+      border-top: 1px solid var(--border);
+    }
+.books-program-head {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 32px;
+    }
+.books-program-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.25;
+      margin: 10px 0 8px;
+    }
+.books-program-sub {
+      font-size: 0.92rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+.books-grid { grid-template-columns: repeat(3, 1fr); }
+.books-bundle { grid-template-columns: 1fr; gap: 24px; }
+.books-grid { grid-template-columns: repeat(2, 1fr); }
+.books-grid { grid-template-columns: 1fr; }
+
+/* ─── Legal pages ─── */
+    .legal-head {
+      background: var(--navy);
+      padding: 150px 0 64px;
+      position: relative;
+      overflow: hidden;
+    }
+    .legal-head::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+    }
+    .legal-head-inner { position: relative; z-index: 1; }
+    .legal-title {
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+    .legal-updated {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--gold);
+      margin-bottom: 22px;
+    }
+    .legal-summary {
+      font-size: 1.02rem;
+      color: rgba(255,255,255,0.68);
+      max-width: 840px;
+      line-height: 1.75;
+    }
+    .legal-body { background: var(--white); padding: 72px 0 96px; }
+    .legal-container { max-width: 880px; }
+    .legal-container h2 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 44px 0 14px;
+      padding-top: 26px;
+      border-top: 1px solid var(--border);
+    }
+    .legal-container h2:first-of-type { margin-top: 0; padding-top: 0; border-top: none; }
+    .legal-container h3 {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--navy-mid);
+      margin: 26px 0 8px;
+    }
+    .legal-container p { font-size: 0.97rem; line-height: 1.8; margin-bottom: 16px; color: var(--text); }
+    .legal-container ul { list-style: disc; padding-left: 24px; margin-bottom: 18px; }
+    .legal-container li { font-size: 0.97rem; line-height: 1.75; margin-bottom: 8px; color: var(--text); }
+    .legal-container a { color: var(--navy-light); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
+    .legal-container a:hover { color: var(--gold-dark); }
+    .legal-callout {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: var(--radius-sm);
+      padding: 20px 24px;
+      margin-bottom: 20px;
+    }
+    .legal-callout p { margin-bottom: 0; }
+    .legal-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      margin-top: 32px;
+    }
+    .legal-panel h3 { margin-top: 0; }
+    .legal-panel p:last-child { margin-bottom: 0; }
   </style>
 </head>
 <body>
 
-  <div class="nav-back">
-    <div style="max-width:780px;margin:0 auto;">
-      <a href="/">← Back to diverseindustriesinc.com</a>
+  <!-- ─── Navbar ─── -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="index.html#hero" class="nav-logo">
+        <img src="assets/diverse-logo-64.png" alt="Diverse Industries Inc." class="nav-logo-img" />
+        <span class="nav-brand-text">DIVERSE<br>INDUSTRIES</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html#advisory">Consulting</a>
+        <a href="index.html#ai-tools">AI Tools</a>
+        <a href="index.html#services">Catalog</a>
+        <a href="business-plan.html">Business Plan</a>
+        <a href="index.html#books">Books</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+      <a href="index.html#contact" class="nav-cta">Get Started</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html#advisory" onclick="closeMobile()">Consulting</a>
+    <a href="index.html#ai-tools" onclick="closeMobile()">AI Tools</a>
+    <a href="index.html#services" onclick="closeMobile()">Catalog</a>
+    <a href="business-plan.html" onclick="closeMobile()">Business Plan</a>
+    <a href="index.html#books" onclick="closeMobile()">Books</a>
+    <a href="index.html#about" onclick="closeMobile()">About</a>
+    <a href="index.html#contact" onclick="closeMobile()">Contact</a>
+    <a href="index.html#contact" class="btn btn-primary" onclick="closeMobile()">Get Started</a>
   </div>
 
-  <div class="container">
-    <h1 class="page-title">Terms &amp; Conditions</h1>
-    <p class="page-date">Effective date: September 6, 2026</p>
-
-    <nav class="toc">
-      <h2>Contents</h2>
-      <ol>
-        <li><a href="#acceptance">Acceptance of Terms</a></li>
-        <li><a href="#services">Our Services</a></li>
-        <li><a href="#ai-tools">AI Tools &amp; Products</a></li>
-        <li><a href="#consulting">Consulting Services</a></li>
-        <li><a href="#payment">Payment &amp; Billing</a></li>
-        <li><a href="#intellectual-property">Intellectual Property</a></li>
-        <li><a href="#user-conduct">User Conduct</a></li>
-        <li><a href="#disclaimer">Disclaimer of Warranties</a></li>
-        <li><a href="#limitation">Limitation of Liability</a></li>
-        <li><a href="#indemnification">Indemnification</a></li>
-        <li><a href="#governing-law">Governing Law</a></li>
-        <li><a href="#changes">Changes to Terms</a></li>
-        <li><a href="#contact">Contact Us</a></li>
-      </ol>
-    </nav>
-
-    <h2 id="acceptance">1. Acceptance of Terms</h2>
-    <p>By accessing or using the Diverse Industries Inc. website, products, or services, you agree to be bound by these Terms & Conditions. If you do not agree to these terms, do not use our services. These terms apply to all visitors, users, and customers of diverseindustriesinc.com and any associated AI tools or products.</p>
-
-    <h2 id="services">2. Our Services</h2>
-    <p>Diverse Industries Inc. provides:</p>
-    <ul>
-      <li><strong>Business consulting services</strong> across strategy, operations, staffing, sales, and AI integration</li>
-      <li><strong>AI-powered software tools</strong> — web-based applications including but not limited to DealIQ Pro, DualBroker CRM, RAG Command Center, and PromptForge Pro</li>
-      <li><strong>Digital products</strong> — downloadable prompt libraries, templates, blueprints, and related content sold through Gumroad</li>
-    </ul>
-
-    <h2 id="ai-tools">3. AI Tools &amp; Products</h2>
-    <p>Our AI tools are provided "as is" to assist with business and professional tasks. You agree to:</p>
-    <ul>
-      <li>Use our AI tools only for lawful purposes and in compliance with all applicable laws and regulations</li>
-      <li>Not use our AI tools to generate content that is illegal, defamatory, discriminatory, or harmful</li>
-      <li>Not reverse engineer, decompile, or extract the underlying technology or proprietary components of our tools</li>
-      <li>Understand that AI-generated output may contain inaccuracies — you are responsible for reviewing and validating outputs before use in professional or business decisions</li>
-    </ul>
-    <p>Some AI tools require account creation. You are responsible for maintaining the confidentiality of your account credentials.</p>
-
-    <h2 id="consulting">4. Consulting Services</h2>
-    <p>Engagements for business consulting services are subject to a separate written agreement that outlines scope, deliverables, timeline, and fees. Consulting engagements begin upon execution of that agreement and payment of any applicable deposit.</p>
-
-    <h2 id="payment">5. Payment &amp; Billing</h2>
-    <p>All product purchases are processed through <a href="https://gumroad.com" target="_blank" rel="noopener">Gumroad</a>, our third-party payment processor. By making a purchase, you agree to Gumroad's <a href="https://gumroad.com/terms" target="_blank" rel="noopener">Terms of Service</a>. Refund policies are as follows:</p>
-    <ul>
-      <li><strong>30-day refund guarantee</strong> — if you are not satisfied with a digital product, contact us within 30 days of purchase for a full refund.</li>
-      <li><strong>No refunds</strong> — after 30 days from date of purchase, unless otherwise agreed in writing.</li>
-      <li><strong>Consulting engagements</strong> — refund terms are governed by the individual engagement agreement.</li>
-    </ul>
-
-    <h2 id="intellectual-property">6. Intellectual Property</h2>
-    <p>All content, designs, code, branding, logos, and materials on this website and in our products are the exclusive property of Diverse Industries Inc. unless otherwise stated. Purchased digital products are licensed for personal or internal business use — you may not redistribute, resell, or sublicense them without prior written consent.</p>
-    <p><strong>White-label licenses</strong>, where applicable, are governed by separate written agreements that grant specific redistribution rights.</p>
-
-    <h2 id="user-conduct">7. User Conduct</h2>
-    <p>You agree not to:</p>
-    <ul>
-      <li>Use our services to transmit any harmful code, viruses, or malicious content</li>
-      <li>Attempt to gain unauthorized access to our systems or other users' accounts</li>
-      <li>Engage in any activity that disrupts, impairs, or interferes with our services</li>
-      <li>Impersonate Diverse Industries Inc. or its representatives</li>
-    </ul>
-
-    <h2 id="disclaimer">8. Disclaimer of Warranties</h2>
-    <p>Our services and products are provided "as is" and "as available" without warranties of any kind, either express or implied, including but not limited to implied warranties of merchantability, fitness for a particular purpose, and non-infringement. We do not warrant that our AI tools will be error-free, uninterrupted, or meet your specific requirements.</p>
-
-    <h2 id="limitation">9. Limitation of Liability</h2>
-    <p>To the fullest extent permitted by law, Diverse Industries Inc. and its owner, Anthony Watson, shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to loss of profits, data, or business opportunities, arising out of or related to your use of our services or products — regardless of whether such damages were foreseeable or whether we were advised of the possibility of such damages.</p>
-
-    <h2 id="indemnification">10. Indemnification</h2>
-    <p>You agree to indemnify, defend, and hold harmless Diverse Industries Inc. and its owner from any claims, damages, losses, or expenses (including reasonable legal fees) arising out of your violation of these Terms or your misuse of our services.</p>
-
-    <h2 id="governing-law">11. Governing Law</h2>
-    <p>These Terms are governed by and construed in accordance with the laws of the State of Georgia, USA, without regard to its conflict of law principles. Any disputes arising from these Terms shall be resolved in the courts of Fulton County, Georgia.</p>
-
-    <h2 id="changes">12. Changes to Terms</h2>
-    <p>We reserve the right to update these Terms at any time. Material changes will be communicated by updating the "Effective date" at the top of this page and, where appropriate, via email notification. Your continued use of our services after any changes constitutes acceptance of the revised terms.</p>
-
-    <h2 id="contact">13. Contact Us</h2>
-
-    <div class="contact-box">
-      <h3>Diverse Industries Inc.</h3>
-      <p><strong>Email:</strong> <a href="mailto:support@diverseinc.net">support@diverseinc.net</a></p>
-      <p><strong>Phone:</strong> <a href="tel:+16784444192">+01-678-444-4192</a></p>
-      <p><strong>Address:</strong> 3355 Lenox Rd NE Ste 750, Atlanta, GA 30326</p>
+  <!-- ─── Page head ─── -->
+  <section class="legal-head">
+    <div class="container legal-head-inner">
+      <span class="section-label">Legal</span>
+      <h1 class="legal-title">Terms of Use</h1>
+      <p class="legal-updated">Last updated: December 29, 2026</p>
+      <p class="legal-summary">
+        These Terms of Use govern your use of this website, the Diverse Industries Inc. app catalogue, the Business Finance Suite, our advisory services, and our books and educational material. They explain what we sell and how it is licensed to you, what the Business Finance Suite is and is not, how refunds work, who owns what, what we ask of you, and the law that applies. Please read them before you buy anything from us or begin a project with us.
+      </p>
     </div>
-  </div>
+  </section>
 
+  <!-- ─── Terms ─── -->
+  <section class="legal-body">
+    <div class="container legal-container">
+
+<h2>1. Agreement to These Terms</h2>
+<p>
+  These Terms of Use ("Terms", "Agreement") govern your use of this website, the Diverse Industries Inc. app
+  catalogue, the Business Finance Suite, our advisory services, and our published books and educational material.
+  By using this website, by purchasing a product or service from us, by opening an account in the Business Finance
+  Suite client application, or by using that application, you agree to these Terms. If you do not agree with them,
+  do not use the site and do not purchase from us.
+</p>
+<p>
+  We may update these Terms from time to time. The "Last updated" date at the top of this page tells you when the
+  current version took effect, and the most recent version is always the one published on this page.
+</p>
+
+<h2>2. The Company and How to Reach Us</h2>
+<p>
+  Diverse Industries Inc. ("Diverse Industries Inc.", "we", "us") is the legal entity that operates this website and
+  the products and services described in these Terms. The operator is Anthony Watson, sole operator.
+</p>
+<ul>
+  <li>Address of record: 3355 Lenox Rd NE, Suite 750, Atlanta, GA 30326, United States</li>
+  <li>Phone: +1-678-444-4192</li>
+  <li>Email: <a href="mailto:support@diverseinc.net">support@diverseinc.net</a></li>
+  <li>Business email: <a href="mailto:awatson@diverseindustriesinc.com">awatson@diverseindustriesinc.com</a></li>
+</ul>
+<p>
+  We operate the following sites and properties: www.diverseindustriesinc.com, which is also served at
+  diverseinc.net; the catalogue storefront at store.diverseindustriesinc.com; checkout at diverseinc.gumroad.com;
+  and the Business Finance Suite client application, which is operated by the platform operator.
+</p>
+
+<h2>3. The Catalogue</h2>
+<h3>What we sell</h3>
+<p>
+  The catalogue is a collection of 29 AI and business applications. Individual applications are priced from $29 one-time,
+  and a separate bundle of 25 AI tools and 13 blueprints is $297 one-time. We also sell advisory services, the Business Finance Suite at $2,995 one-time,
+  and a published book series.
+</p>
+<h3>Digital products delivered as downloads</h3>
+<p>
+  Catalogue products are digital goods. Delivery is by download, not by shipment, and a purchase gives you the files
+  and your licence to use them under these Terms.
+</p>
+<h3>One-time purchases</h3>
+<p>
+  Catalogue purchases are one-time purchases. There is no subscription, no renewal, and no recurring charge for
+  catalogue products sold through our storefront.
+</p>
+<h3>Licence for your own use</h3>
+<p>
+  Each purchase is licensed to you for your own use. A licence covers one person, or one business. You may install and
+  use a purchased product within your own business. You may not resell, redistribute, sublicense, share, or give away
+  the files or the source code, and you may not make a purchased product available to anyone else.
+</p>
+<h3>30-day money-back guarantee</h3>
+<p>
+  We offer a 30-day money-back guarantee on catalogue purchases. To request a refund, email
+  <a href="mailto:support@diverseinc.net">support@diverseinc.net</a> with your order details and the reason for your
+  request, and we will arrange the refund.
+</p>
+<h3>Free demo access</h3>
+<p>
+  Some applications can be demoed free of charge. A free demo does not create a right to keep using a paid product
+  after the demo ends. Access to a paid product lasts only for the purchase you made.
+</p>
+
+<h2>4. The Business Finance Suite</h2>
+<p>
+  The Business Finance Suite is a business-credit and funding-readiness advisory and preparation service. It includes
+  a fundability assessment, a roadmap, and 12 months of business finance advisor support. More detail is on the
+  <a href="business-finance-suite.html">Business Finance Suite page</a>.
+</p>
+<h3>What it is not</h3>
+<ul>
+  <li>Diverse Industries Inc. is not a lender, a broker, or a financial institution.</li>
+  <li>The Business Finance Suite does not approve credit.</li>
+  <li>The Business Finance Suite is not personal credit repair.</li>
+</ul>
+<h3>No guaranteed outcomes</h3>
+<p>
+  No funding approval, credit limit, credit score change, or any other funding outcome is guaranteed or promised.
+  Individual results vary. A customer may be matched with funding options, but every decision, approval, amount, and
+  term is made by third-party lenders and vendors, not by us.
+</p>
+<h3>Any published client experience is an individual experience</h3>
+<p>
+  If a customer testimonial or client experience is ever published on this site, it will describe one individual experience. It is not a typical result and
+  it is not a guarantee of what will happen for you.
+</p>
+<h3>We do not sell business opportunities</h3>
+<p>
+  The company does not sell business opportunities. If you refer someone to the Business Finance Suite, you are a
+  referral only. We promise no income, profit, or commission, we charge the referrer no fee, and we make no earnings
+  claim of any kind. A referral arrangement is a referral conversation only.
+</p>
+<h3>Fees, funding partner fees, and payment terms</h3>
+<p>
+  The Business Finance Suite is $2,995 one-time. A funding partner may charge a success fee. If such a fee applies to
+  you, it is disclosed to you in writing before any funding is requested, and you may decline it. We do not add a fee of
+  our own that you have not first seen in writing.
+</p>
+<p>
+  A 50% deposit reserves your place and the balance is due at onboarding. If the assessment and roadmap are not
+  delivered within 14 days of payment, you are entitled to a full refund. Once the assessment and roadmap have been
+  delivered, the service is non-refundable.
+</p>
+
+<h2>5. Advisory Services</h2>
+<p>
+  Our advisory services are Business Strategy, AI Integration, Staffing &amp; Talent, and Sales &amp; Marketing. They
+  are delivered remotely by Diverse Industries Inc. The scope of the work and the fees are agreed in writing before the
+  work begins.
+</p>
+<p>
+  Outcomes depend on your business, on your own decisions and execution, and on factors outside our control. We do not
+  guarantee any particular result from advisory work.
+</p>
+
+<h2>6. Books and Educational Material</h2>
+<p>
+  Our published book series and other educational material are licensed to you for personal, non-commercial use of the
+  copy you purchased. You may read, print, and use that copy for yourself or within your own business. You may not
+  resell, redistribute, sublicense, share, or give away the text or files, and you may not include them in a product,
+  course, or other offering that you sell.
+</p>
+
+<h2>7. Intellectual Property</h2>
+<ul>
+  <li>We own the applications, designs, copy, code, and books we publish, together with the related intellectual property rights. That ownership stays with us, and you get a licence, not ownership of the product.</li>
+  <li>You own what you have paid for: your receipts, your purchases, and the business information and data you enter into the Business Finance Suite client application.</li>
+  <li>You keep your own rights in any material you give us, and you give us a limited right to use that material to deliver and support the service.</li>
+  <li>We may use the materials we provide, and the information you provide to us, to deliver the service, to support you, and to improve the catalogue.</li>
+</ul>
+
+<h2>8. Acceptable Use</h2>
+<ul>
+  <li>No resale or redistribution. You may not resell, redistribute, sublicense, or share a purchased product or its files.</li>
+  <li>No reverse engineering. You may not reverse engineer, decompile, or attempt to extract the source code of a purchased application, except to the extent that such a restriction is not permitted by law.</li>
+  <li>No unlawful use. You may not use any product or service for an unlawful purpose, or in a way that infringes the rights of anyone else.</li>
+  <li>No scraping or automated extraction. You may not scrape, crawl, or use automated tools to harvest the catalogue, the pricing, or the content of this site.</li>
+  <li>No interference. You may not interfere with the operation of this site, attempt to gain unauthorised access, or attempt to disrupt the site or other users.</li>
+</ul>
+
+<h2>9. Third-Party Services and Links</h2>
+<p>
+  Catalogue purchases are paid for and delivered through Gumroad, which acts as the merchant of record for those
+  transactions. Your purchase is completed on Gumroad under Gumroad's own terms and conditions.
+</p>
+<p>
+  The Business Finance Suite client application is operated by a third party. That application has its own privacy
+  policy and its own terms of use, and those apply to you in addition to these Terms when you use the application.
+</p>
+<p>
+  Links to third-party sites are provided for convenience. We do not control third-party sites or their content, we do
+  not endorse them, and we are not responsible for their content, products, privacy practices, or availability.
+</p>
+
+<h2>10. Fees and Taxes</h2>
+<p>
+  Fees are as stated at checkout, plus any taxes that apply. Where taxes are required, they are added at checkout.
+</p>
+
+<h2>11. Disclaimers</h2>
+<p>
+  This site and the digital products are provided "as is" and "as available". To the fullest extent permitted by law,
+  we disclaim all warranties, express or implied, including merchantability, fitness for a particular purpose, and
+  non-infringement.
+</p>
+<p>
+  We do not warrant that this site or any product will be uninterrupted, free of defects, free of errors, or suitable
+  for any particular purpose.
+</p>
+
+<h2>12. Indemnity</h2>
+<p>
+  You agree to defend and indemnify Diverse Industries Inc. against claims arising from your use of this site or a
+  purchased product in a way that is unlawful or in breach of these Terms, and you agree to indemnify us for the
+  damages and costs we incur as a result. We will do the same for you in respect of claims arising from our breach of
+  these Terms. Each side's obligation under this section is limited to the amount actually paid for the product or
+  service in question.
+</p>
+
+<h2>13. Limitation of Liability</h2>
+<p>
+  To the maximum extent permitted by law, neither of us is liable for indirect, incidental, special, consequential, or
+  punitive damages, or for lost profits, revenue, data, or business opportunity, arising out of or related to this site
+  or a purchased product, even if we were advised of the possibility of those damages.
+</p>
+<p>
+  To the maximum extent permitted by law, our total liability arising out of or relating to any product or service is
+  limited to the amount you actually paid us for that product or service.
+</p>
+<p>
+  Nothing in these Terms excludes or limits liability or rights that cannot lawfully be excluded or limited.
+</p>
+
+<h2>14. Changes to These Terms</h2>
+<p>
+  We may update these Terms as our site, products, and services change. The "Last updated" date at the top of this page
+  changes when we do, and the most recent version is the one published on this page. Continuing to use this site, or
+  continuing to use a product or service you have purchased, means you accept the current version of these Terms.
+</p>
+
+<h2>15. Termination</h2>
+<p>
+  You may stop using this site at any time. We may suspend or end your access if you breach these Terms. Termination does
+  not affect obligations that by their nature should continue, including payment obligations, licence and acceptable use
+  restrictions, disclaimers, limitation of liability, and governing law. Refunds are handled as described in
+  "The catalogue" and "The Business Finance Suite" above.
+</p>
+
+<h2>16. Governing Law and Venue</h2>
+<p>
+  These Terms are governed by the laws of the State of Georgia, USA, without regard to its conflict of laws rules. The
+  state and federal courts located in Fulton County, Georgia have exclusive jurisdiction, and you consent to personal
+  jurisdiction in those courts.
+</p>
+
+<h2>17. Severability and Entire Agreement</h2>
+<p>
+  If a provision of these Terms is held unenforceable, that provision will be enforced to the maximum extent permitted
+  by law and the rest of these Terms will stay in effect. These Terms, together with any written scope and fee agreement
+  for advisory work, form the entire agreement between us on the subject matter of these Terms and replace any earlier
+  discussion or understanding about it.
+</p>
+
+<h2>18. Contact</h2>
+<div class="legal-panel">
+<h3>Diverse Industries Inc.</h3>
+<p>
+  3355 Lenox Rd NE, Suite 750<br />
+  Atlanta, GA 30326<br />
+  United States
+</p>
+<p>
+  Phone: <a href="tel:+16784444192">+1-678-444-4192</a><br />
+  Email: <a href="mailto:support@diverseinc.net">support@diverseinc.net</a><br />
+  Business email: <a href="mailto:awatson@diverseindustriesinc.com">awatson@diverseindustriesinc.com</a>
+</p>
+<p>
+  We also publish a <a href="privacy-policy.html">Privacy Policy</a> that explains what information we collect and how we
+  use it.
+</p>
+</div>
+
+    </div>
+  </section>
+
+  <!-- ─── Footer ─── -->
+  <footer>
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="footer-brand-lockup">
+            <img src="assets/diverse-logo-512.png" alt="Diverse Industries Inc." class="footer-logo-img" />
+            <span class="footer-brand-text">DIVERSE INDUSTRIES</span>
+          </div>
+          <p>Software &amp; AI tools for solo operators. 29 apps, all buy-once, all free to demo. Built in Atlanta.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/diverseinc.net" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://twitter.com/diverseinc1" target="_blank" rel="noopener" aria-label="Twitter/X">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.74l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/diverseindustriesinc/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+            <a href="https://www.youtube.com/channel/UC4eXImv7aElpcC0tqOIzQQA" target="_blank" rel="noopener" aria-label="YouTube">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <a href="http://www.linkedin.com/in/awatsondiverseindustriesinc" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="index.html?service=strategy#contact">Business Strategy</a></li>
+            <li><a href="index.html?service=ai#contact">AI Integration</a></li>
+            <li><a href="index.html?service=staffing#contact">Staffing &amp; Talent</a></li>
+            <li><a href="index.html?service=marketing#contact">Sales &amp; Marketing</a></li>
+            <li><a href="index.html?service=funding#contact">Business Finance Suite</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>AI Tools</h4>
+          <ul>
+            <li><a href="https://dealiq.diverseindustriesinc.com/broker" target="_blank" rel="noopener">DealIQ Pro</a></li>
+            <li><a href="https://promptforge-seven-navy.vercel.app" target="_blank" rel="noopener">PromptForge Pro</a></li>
+            <li><a href="https://store.diverseindustriesinc.com" target="_blank" rel="noopener">DualBroker CRM</a></li>
+            <li><a href="https://rag-command-center.vercel.app" target="_blank" rel="noopener">RAG Command Center</a></li>
+            <li><a href="https://store.diverseindustriesinc.com" target="_blank" rel="noopener">Full Catalog →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="index.html#books">Books</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="https://store.diverseindustriesinc.com">AI Catalog</a></li>
+            <li><a href="https://diverseinc.net" target="_blank" rel="noopener">DiverseInc.net</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Diverse Industries Inc. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="terms.html">Terms & Conditions</a>
+          <a href="privacy-policy.html">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* ─── Navbar scroll ─── */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    /* ─── Mobile menu ─── */
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+    function closeMobile() { mobileMenu.classList.remove('open'); }
+  </script>
 </body>
 </html>

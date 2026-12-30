@@ -1,0 +1,1621 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business Plan — Diverse Industries Inc.</title>
+  <meta name="description" content="Diverse Industries Inc. publishes its business plan: a one-person software studio in Atlanta, Georgia, with 29 live apps — 28 hosted on Vercel and one on GitHub Pages — plus five published Gumroad products and the $297 bundle, across 7 categories, advisory work, and a resold business-credit and funding-readiness platform at $2,995." />
+  <meta property="og:title" content="Business Plan — Diverse Industries Inc." />
+  <meta property="og:description" content="Diverse Industries Inc. publishes its business plan: a one-person software studio in Atlanta, Georgia, with 29 live apps — 28 hosted on Vercel and one on GitHub Pages — plus five published Gumroad products and the $297 bundle, across 7 categories, advisory work, and a resold business-credit and funding-readiness platform at $2,995." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.diverseindustriesinc.com/business-plan.html" />
+  <link rel="canonical" href="https://www.diverseindustriesinc.com/business-plan.html" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/diverse-logo-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/diverse-logo-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/diverse-logo-180.png" />
+  <meta property="og:image" content="https://www.diverseindustriesinc.com/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://www.diverseindustriesinc.com/assets/og-image.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5TBN3N8VEQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5TBN3N8VEQ');
+  </script>
+  <style>
+    /* ─── Reset & Base ─── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy:       #0A2540;
+      --navy-mid:   #0f3460;
+      --navy-light: #1a4a7a;
+      --gold:       #F5A623;
+      --gold-dark:  #d4911e;
+      --gold-light: #ffc857;
+      --white:      #ffffff;
+      --surface:    #F4F6FB;
+      --text:       #1A1A2E;
+      --muted:      #64748B;
+      --border:     #E2E8F0;
+      --radius:     16px;
+      --radius-sm:  10px;
+      --shadow:     0 2px 16px rgba(10,37,64,0.06);
+      --shadow-md:   0 8px 32px rgba(10,37,64,0.10);
+      --shadow-lg:   0 20px 60px rgba(10,37,64,0.14);
+      --shadow-gold: 0 8px 32px rgba(245,166,35,0.25);
+      --max-w:       1200px;
+      --section-py:  96px;
+      --nav-h:       72px;
+    }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+
+    /* ─── Utilities ─── */
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+    .section-label {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+    .section-sub {
+      font-size: 1.05rem;
+      color: var(--muted);
+      max-width: 560px;
+      line-height: 1.7;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    /* ─── Buttons ─── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: all 0.2s ease;
+      font-family: 'Inter', sans-serif;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: var(--navy);
+      border-color: var(--gold);
+    }
+    .btn-primary:hover { background: var(--gold-dark); border-color: var(--gold-dark); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(245,166,35,0.35); }
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border-color: rgba(255,255,255,0.6);
+    }
+    .btn-outline:hover { background: rgba(255,255,255,0.1); border-color: var(--white); transform: translateY(-2px); }
+    .btn-outline-navy {
+      background: transparent;
+      color: var(--navy);
+      border-color: var(--navy);
+    }
+    .btn-outline-navy:hover { background: var(--navy); color: var(--white); transform: translateY(-2px); }
+    .btn-sm { padding: 10px 20px; font-size: 0.875rem; }
+
+    /* ─── Navbar ─── */
+    .navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      padding: 0 24px;
+      background: rgba(10,37,64,0.75);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      box-shadow: 0 4px 24px rgba(10,37,64,0.2);
+    }
+    .navbar.scrolled {
+      box-shadow: 0 4px 32px rgba(10,37,64,0.35);
+    }
+    .navbar-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: var(--nav-h);
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      line-height: 1;
+    }
+    .nav-logo-img {
+      height: 36px;
+      width: auto;
+      flex-shrink: 0;
+    }
+    .nav-brand-text {
+      font-size: 0.7rem;
+      font-weight: 800;
+      color: rgba(255,255,255,0.9);
+      letter-spacing: 0.08em;
+      line-height: 1.3;
+      margin-left: 10px;
+      white-space: nowrap;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+    }
+    .nav-links a {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: rgba(255,255,255,0.8);
+      padding: 6px 16px;
+      border-radius: 6px;
+      position: relative;
+      transition: color 0.2s;
+      letter-spacing: 0.01em;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 2px; left: 16px; right: 16px;
+      height: 1.5px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transition: transform 0.2s ease;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-links a:hover::after { transform: scaleX(1); }
+    .nav-cta {
+      margin-left: 16px;
+      display: inline-flex;
+      align-items: center;
+      background: var(--gold);
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 10px 24px;
+      border-radius: 50px;
+      letter-spacing: 0.01em;
+      transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
+    }
+    .nav-cta:hover { background: var(--gold-dark); box-shadow: 0 4px 16px rgba(245,166,35,0.35); transform: translateY(-1px); }
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 8px;
+      background: none;
+      border: none;
+    }
+    .hamburger span {
+      width: 22px;
+      height: 2px;
+      background: var(--white);
+      border-radius: 2px;
+    }
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: var(--navy);
+      z-index: 999;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--white);
+      padding: 12px 24px;
+      border-radius: 8px;
+    }
+    .mobile-menu a:hover { color: var(--gold); }
+    .mobile-menu .btn { margin-top: 16px; }
+
+    /* ─── Hero ─── */
+    .hero {
+      min-height: 100vh;
+      background: var(--navy);
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+    /* Animated grid overlay */
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+    }
+    /* Floating orb shapes */
+    .hero-orb {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      filter: blur(60px);
+    }
+    .hero-orb-1 {
+      width: 500px; height: 500px;
+      top: -150px; right: -80px;
+      background: radial-gradient(circle, rgba(245,166,35,0.15) 0%, transparent 70%);
+      animation: orbFloat1 8s ease-in-out infinite;
+    }
+    .hero-orb-2 {
+      width: 400px; height: 400px;
+      bottom: -100px; left: -100px;
+      background: radial-gradient(circle, rgba(26,74,122,0.8) 0%, transparent 70%);
+      animation: orbFloat2 10s ease-in-out infinite;
+    }
+    .hero-orb-3 {
+      width: 200px; height: 200px;
+      top: 40%; left: 55%;
+      background: radial-gradient(circle, rgba(245,166,35,0.08) 0%, transparent 70%);
+      animation: orbFloat3 6s ease-in-out infinite;
+    }
+    @keyframes orbFloat1 {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(30px) scale(1.05); }
+    }
+    @keyframes orbFloat2 {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-25px) scale(1.08); }
+    }
+    @keyframes orbFloat3 {
+      0%, 100% { transform: translate(0, 0); }
+      33% { transform: translate(20px, -15px); }
+      66% { transform: translate(-10px, 10px); }
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 140px 0 80px;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(245,166,35,0.1);
+      border: 1px solid rgba(245,166,35,0.2);
+      color: var(--gold);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 50px;
+      margin-bottom: 28px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .hero-badge-dot {
+      width: 6px; height: 6px;
+      background: var(--gold);
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+      flex-shrink: 0;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.4); }
+    }
+    .hero h1 {
+      font-size: clamp(3.2rem, 7.5vw, 6rem);
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.0;
+      margin-bottom: 28px;
+      max-width: 820px;
+      letter-spacing: -0.03em;
+    }
+    .hero h1 .gold {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-sub {
+      font-size: clamp(1.05rem, 2vw, 1.2rem);
+      color: rgba(255,255,255,0.55);
+      max-width: 520px;
+      line-height: 1.75;
+      margin-bottom: 40px;
+      font-weight: 400;
+    }
+    .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+    .hero-ctas .btn { font-size: 0.95rem; padding: 14px 30px; font-weight: 700; border-radius: 50px; }
+    .hero-ctas .btn-primary {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      border: none;
+      color: var(--navy);
+      box-shadow: 0 4px 24px rgba(245,166,35,0.3);
+    }
+    .hero-ctas .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(245,166,35,0.4);
+    }
+    .hero-ctas .btn-outline {
+      background: rgba(255,255,255,0.07);
+      border: 1.5px solid rgba(255,255,255,0.2);
+      color: rgba(255,255,255,0.85);
+      backdrop-filter: blur(8px);
+    }
+    .hero-ctas .btn-outline:hover { background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.35); transform: translateY(-2px); }
+    .hero-stats {
+      display: flex;
+      gap: 56px;
+      margin-top: 64px;
+      padding-top: 36px;
+      border-top: 1px solid rgba(255,255,255,0.07);
+    }
+    .hero-stat-value {
+      font-size: 2rem;
+      font-weight: 900;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+    .hero-stat-label {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.4);
+      margin-top: 6px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    /* ─── Section base ─── */
+    section { padding: var(--section-py) 0; }
+    .section-header { margin-bottom: 56px; }
+
+
+
+    /* ─── Trusted By strip ─── */
+    .trusted-by {
+      background: var(--white);
+      padding: 48px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .trusted-label {
+      text-align: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+    .trusted-logos {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+    .trusted-logo {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      opacity: 0.45;
+      transition: opacity 0.2s;
+    }
+    .trusted-logo:hover { opacity: 0.75; }
+    .trusted-logo-icon {
+      width: 48px; height: 48px;
+      background: var(--surface);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--border);
+    }
+    .trusted-logo-icon svg { width: 24px; height: 24px; color: var(--navy); }
+    .trusted-logo-name {
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+    }
+
+    /* ─── How It Works ─── */
+    .how-it-works { background: var(--white); }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+      position: relative;
+    }
+    .steps-grid::before {
+      content: '';
+      position: absolute;
+      top: 32px;
+      left: calc(16.67% + 20px);
+      right: calc(16.67% + 20px);
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), var(--navy));
+      opacity: 0.25;
+    }
+    .step-card {
+      text-align: center;
+      padding: 0 16px;
+    }
+    .step-number {
+      width: 64px; height: 64px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: var(--navy);
+      font-size: 1.5rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      box-shadow: 0 4px 20px rgba(245,166,35,0.3);
+      position: relative;
+      z-index: 1;
+    }
+    .step-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .step-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    /* ─── Testimonials ─── */
+    .testimonials { background: var(--surface); }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .testimonial-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 32px;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .testimonial-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .testimonial-stars {
+      display: flex;
+      gap: 3px;
+    }
+    .testimonial-stars svg { width: 16px; height: 16px; fill: var(--gold); }
+    .testimonial-quote {
+      font-size: 0.95rem;
+      color: var(--text);
+      line-height: 1.7;
+      flex: 1;
+      font-style: italic;
+    }
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    .testimonial-avatar {
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      font-size: 1rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .testimonial-name {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .testimonial-role {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    /* ─── Count-up animation ─── */
+    .count-up { transition: color 0.3s; }
+    .about-stat-card.counting .about-stat-value { animation: countFlash 0.3s ease; }
+    @keyframes countFlash {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+    }
+
+    /* ─── Catalog CTA (upgraded) ─── */
+    .catalog-cta-inner {
+      border: 2px solid rgba(245,166,35,0.25);
+      border-radius: 24px;
+      padding: 64px 48px;
+      position: relative;
+      overflow: hidden;
+    }
+    .catalog-cta-inner::before {
+      content: '';
+      position: absolute;
+      inset: -2px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, var(--gold), transparent 50%, var(--gold));
+      z-index: 0;
+      opacity: 0.15;
+      animation: borderGlow 4s ease-in-out infinite;
+    }
+    @keyframes borderGlow {
+      0%, 100% { opacity: 0.15; }
+      50% { opacity: 0.3; }
+    }
+    .catalog-cta-inner > * { position: relative; z-index: 1; }
+    .catalog-cta .section-sub { max-width: 640px; }
+
+    /* ─── Section divider ─── */
+    .section-divider {
+      width: 48px;
+      height: 4px;
+      background: linear-gradient(90deg, var(--gold), var(--navy));
+      border-radius: 2px;
+      margin: 0 auto 16px;
+    }
+
+    /* ─── Services (Start-Ups A-Z) ─── */
+    .services { background: var(--surface); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      cursor: default;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--navy));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(245,166,35,0.3);
+    }
+    .service-card:hover::after { transform: scaleX(1); }
+    .service-icon {
+      width: 48px; height: 48px;
+      background: rgba(245,166,35,0.1);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+      color: var(--gold);
+      transition: background 0.2s, color 0.2s;
+    }
+    .service-card:hover .service-icon { background: var(--gold); color: var(--white); }
+    .service-icon svg { width: 22px; height: 22px; stroke-width: 1.8; }
+    .service-card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+    .service-card p {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.65;
+      margin-bottom: 16px;
+    }
+    .service-card .service-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.02em;
+    }
+    .service-card .service-link svg { width: 14px; height: 14px; transition: transform 0.2s; }
+    .service-card:hover .service-link svg { transform: translateX(4px); }
+
+    /* ─── AI Tools ─── */
+    .ai-tools { background: var(--white); }
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    .tool-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      background: var(--white);
+      display: flex;
+      flex-direction: column;
+    }
+    .tool-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+    .tool-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--navy), var(--gold));
+    }
+    .tool-badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 3px 10px;
+      border-radius: 50px;
+      margin-bottom: 16px;
+      width: fit-content;
+    }
+    .tool-card-icon {
+      width: 64px; height: 64px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      background: linear-gradient(135deg, rgba(10,37,64,0.08), rgba(10,37,64,0.04));
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .tool-card-icon svg { width: 30px; height: 30px; color: var(--navy); }
+    .tool-card h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .tool-card .tool-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.65;
+      margin-bottom: 20px;
+      flex: 1;
+    }
+    .tool-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .tool-price {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .tool-price span { font-weight: 400; color: var(--muted); font-size: 0.8rem; }
+
+    /* ─── Catalog CTA ─── */
+    .catalog-cta {
+      background: var(--navy);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .catalog-cta::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 70% 80% at 50% 50%, rgba(245,166,35,0.1) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .catalog-cta .section-title { color: var(--white); }
+    .catalog-cta .section-sub { color: rgba(255,255,255,0.65); margin: 0 auto 32px; }
+    .catalog-cta-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .catalog-cta .btn-gold { background: var(--gold); color: var(--navy); font-weight: 700; padding: 16px 36px; font-size: 1rem; }
+    .catalog-cta .btn-gold:hover { background: var(--gold-dark); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(245,166,35,0.4); }
+
+    /* ─── About ─── */
+    .about { background: var(--surface); }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .about-narrative p {
+      font-size: 1rem;
+      color: var(--muted);
+      line-height: 1.8;
+      margin-bottom: 16px;
+    }
+    .about-narrative p:last-child { margin-bottom: 0; }
+    .about-narrative strong { color: var(--navy); }
+    .about-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .about-stat-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 28px;
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+    .about-stat-value {
+      font-size: 2.25rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1;
+    }
+    .about-stat-label {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 6px;
+      line-height: 1.4;
+    }
+
+    /* ─── Contact ─── */
+    .contact { background: var(--white); }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+    .contact-form { display: flex; flex-direction: column; gap: 20px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+    .form-group label {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      padding: 12px 16px;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background: var(--white);
+      transition: border-color 0.2s;
+      outline: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus { border-color: var(--gold); }
+    .form-group textarea { resize: vertical; min-height: 120px; }
+    .form-group .field-error { font-size: 0.8rem; color: #e53e3e; display: none; }
+    .form-group.error input,
+    .form-group.error select,
+    .form-group.error textarea { border-color: #e53e3e; }
+    .form-group.error .field-error { display: block; }
+    .form-success {
+      display: none;
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      border-radius: var(--radius);
+      padding: 24px;
+      color: #059669;
+      font-weight: 600;
+      text-align: center;
+    }
+    .form-success.show { display: block; }
+    .contact-info-cards { display: flex; flex-direction: column; gap: 20px; margin-top: 8px; }
+    .contact-card {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      border: 1px solid var(--border);
+    }
+    .contact-card-icon {
+      width: 44px; height: 44px;
+      background: rgba(10,37,64,0.08);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--navy);
+      flex-shrink: 0;
+    }
+    .contact-card-icon svg { width: 20px; height: 20px; }
+    .contact-card-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+    .contact-card-value {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.5;
+    }
+    .contact-card-value a:hover { color: var(--gold); }
+
+    /* ─── Footer ─── */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.7);
+      padding: 56px 0 32px;
+    }
+    .footer-main {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .footer-brand .nav-logo-main { color: var(--white); font-size: 1.15rem; }
+    .footer-brand .nav-logo-sub { color: rgba(255,255,255,0.5); }
+    .footer-brand p { margin-top: 16px; font-size: 0.875rem; line-height: 1.7; }
+    .footer-logo-img { height: 40px; width: auto; flex-shrink: 0; }
+    /* Footer brand lockup: vector mark + live wordmark */
+    .footer-brand-lockup { display: flex; align-items: center; gap: 12px; margin-bottom: 4px; }
+    .footer-brand-text {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: 0.08em;
+      line-height: 1.3;
+      white-space: nowrap;
+    }
+    .hero-logo-img { height: 96px; width: auto; margin: 0 auto 18px; display: block; filter: drop-shadow(0 8px 24px rgba(0,0,0,0.35)); }
+    .about-logo-img { height: 64px; width: auto; margin-bottom: 18px; display: block; filter: drop-shadow(0 4px 12px rgba(10,37,64,0.22)); }
+    .footer-col h4 {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--white);
+      margin-bottom: 16px;
+    }
+    .footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul a { font-size: 0.875rem; transition: color 0.2s; }
+    .footer-col ul a:hover { color: var(--gold); }
+    .footer-social { display: flex; gap: 12px; margin-top: 4px; }
+    .footer-social a {
+      width: 36px; height: 36px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.7);
+      transition: background 0.2s, color 0.2s;
+    }
+    .footer-social a:hover { background: var(--gold); color: var(--navy); }
+    .footer-social svg { width: 16px; height: 16px; }
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 28px;
+      font-size: 0.8rem;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .footer-legal { display: flex; gap: 24px; }
+    .footer-legal a:hover { color: var(--white); }
+
+
+
+    /* ─── Scrollbar ─── */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--surface); }
+    ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+
+    /* ─── Scroll-reveal stagger ─── */
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* ─── Responsive updates ─── */
+    @media (max-width: 1024px) {
+      :root { --section-py: 80px; }
+      .footer-main { grid-template-columns: 1fr 1fr; }
+      .testimonials-grid { grid-template-columns: 1fr 1fr; }
+      .steps-grid::before { display: none; }
+    }
+    @media (max-width: 768px) {
+      :root { --section-py: 64px; }
+      .nav-links, .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      .hero-stats { gap: 24px; flex-wrap: wrap; }
+      .hero-stat-value { font-size: 1.5rem; }
+      .services-grid, .tools-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; }
+      .about-stats { grid-template-columns: 1fr 1fr; }
+      .footer-main { grid-template-columns: 1fr; gap: 32px; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .steps-grid { grid-template-columns: 1fr; gap: 32px; }
+      .steps-grid::before { display: none; }
+      .trusted-logos { gap: 24px; }
+      .lead-form { flex-direction: column; }
+      .catalog-cta-inner { padding: 40px 24px; }
+    }
+    @media (max-width: 480px) {
+      .hero-ctas { flex-direction: column; }
+      .hero-ctas .btn { width: 100%; justify-content: center; }
+      .catalog-cta-btns { flex-direction: column; align-items: center; }
+      .catalog-cta-btns .btn { width: 100%; justify-content: center; }
+    }
+
+/* --- books section (restored 2026-12-29) --- */
+/* ─── Books ─── */
+    .books { background: var(--white); }
+.books-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 24px;
+      align-items: stretch;
+    }
+.book-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+.book-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(245,166,35,0.3);
+    }
+.book-cover {
+      width: 100%;
+      aspect-ratio: 2/3;
+      object-fit: cover;
+      border-radius: var(--radius-sm);
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+.book-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 4px 12px;
+      border-radius: 50px;
+      margin-bottom: 12px;
+    }
+.book-badge-companion { background: var(--navy); color: var(--white); }
+.book-title {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.3;
+      margin-bottom: 6px;
+    }
+.book-subtitle {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.5;
+      margin-bottom: 12px;
+    }
+.book-blurb {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.65;
+      margin-bottom: 18px;
+      flex: 1;
+    }
+.book-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.02em;
+    }
+.book-link:hover { color: var(--gold-dark); }
+.book-link svg { width: 14px; height: 14px; transition: transform 0.2s; }
+.book-link:hover svg { transform: translateX(4px); }
+.books-credit {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 14px;
+    }
+.books-cta { text-align: center; margin-top: 48px; }
+.books-cta .btn {
+      background: var(--gold);
+      color: var(--navy);
+      border-color: var(--gold);
+      font-weight: 700;
+      padding: 16px 36px;
+      font-size: 1rem;
+    }
+.books-cta .btn:hover {
+      background: var(--gold-dark);
+      border-color: var(--gold-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(245,166,35,0.4);
+    }
+.books-note {
+      text-align: center;
+      max-width: 760px;
+      margin: 24px auto 0;
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+/* ─── Books: complete series + workshop (Gumroad) ─── */
+    .books-bundle {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+      gap: 32px;
+      align-items: center;
+      margin-top: 40px;
+      padding: 30px 32px;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, var(--surface) 0%, var(--white) 70%);
+      box-shadow: var(--shadow);
+    }
+.books-bundle-badge { margin-bottom: 12px; }
+.books-bundle-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+.books-bundle-blurb {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+.books-bundle-actions { display: flex; flex-direction: column; }
+.books-bundle-btn {
+      background: var(--gold);
+      color: var(--navy);
+      border-color: var(--gold);
+      font-weight: 700;
+      justify-content: center;
+      text-align: center;
+    }
+.books-bundle-btn:hover {
+      background: var(--gold-dark);
+      border-color: var(--gold-dark);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-gold);
+    }
+.books-bundle-btn svg { width: 16px; height: 16px; }
+.books-bundle-note {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-top: 14px;
+      text-align: center;
+    }
+/* ─── Books: program license ─── */
+    .books-program {
+      margin-top: 56px;
+      padding-top: 44px;
+      border-top: 1px solid var(--border);
+    }
+.books-program-head {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 32px;
+    }
+.books-program-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.25;
+      margin: 10px 0 8px;
+    }
+.books-program-sub {
+      font-size: 0.92rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+.books-grid { grid-template-columns: repeat(3, 1fr); }
+.books-bundle { grid-template-columns: 1fr; gap: 24px; }
+.books-grid { grid-template-columns: repeat(2, 1fr); }
+.books-grid { grid-template-columns: 1fr; }
+
+/* ─── business-plan.html: page-specific additions ─── */
+/* Scoped to .doc-* classes only; no existing site class is redefined. */
+    .doc-hero { background: var(--navy); padding: calc(var(--nav-h) + 64px) 0 64px; }
+    .doc-hero .section-header { margin-bottom: 20px; }
+    .doc-hero .section-title { color: var(--white); }
+    .doc-hero .section-sub { color: rgba(255,255,255,0.7); max-width: 760px; }
+    .doc-meta { color: rgba(255,255,255,0.55); font-size: 0.85rem; line-height: 1.7; }
+    .doc-meta strong { color: rgba(255,255,255,0.85); }
+    .doc-meta a { color: var(--gold); text-decoration: underline; }
+    .doc-body { background: var(--white); padding: 72px 0 0; }
+    .doc-note { border-left: 4px solid var(--gold); background: var(--surface); border-radius: var(--radius-sm); padding: 24px 28px; margin-bottom: 8px; }
+    .doc-section { padding: 44px 0 4px; }
+    .doc-h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 800; color: var(--navy); line-height: 1.2; margin-bottom: 20px; }
+    .doc-h3 { font-size: 1.15rem; font-weight: 700; color: var(--navy); line-height: 1.35; margin: 34px 0 12px; }
+    .doc-body p { font-size: 1rem; line-height: 1.75; color: var(--text); margin-bottom: 18px; }
+    .doc-body ul { list-style: disc; margin: 0 0 18px; padding-left: 24px; }
+    .doc-body ol { list-style: decimal; margin: 0 0 18px; padding-left: 26px; }
+    .doc-body li { font-size: 1rem; line-height: 1.75; color: var(--text); margin-bottom: 10px; }
+    .doc-body li ul, .doc-body li ol { margin: 10px 0 0; }
+    .doc-body strong { color: var(--navy); font-weight: 700; }
+    .doc-body a { color: var(--navy-light); text-decoration: underline; }
+    .doc-body a:hover { color: var(--gold-dark); }
+    .doc-body code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.88em; background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 1px 6px; }
+    .doc-body blockquote { margin: 24px 0; padding: 18px 24px; border-left: 4px solid var(--gold); background: var(--surface); color: var(--muted); font-style: italic; }
+    .doc-note p { margin: 0; font-size: 0.95rem; color: var(--muted); }
+    .doc-note strong { color: var(--navy); }
+    .doc-table { width: 100%; border-collapse: collapse; margin: 8px 0 24px; font-size: 0.92rem; }
+    .doc-table th, .doc-table td { text-align: left; padding: 12px 16px; border: 1px solid var(--border); vertical-align: top; }
+    .doc-table th { background: var(--surface); color: var(--navy); font-weight: 700; }
+    .doc-table tbody tr:nth-child(even) { background: rgba(244,246,251,0.6); }
+    .doc-hr { border: 0; border-top: 1px solid var(--border); margin: 32px 0 0; }
+  </style>
+
+<body>
+
+  <!-- ─── Navbar ─── -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/diverse-logo-64.png" alt="Diverse Industries Inc." class="nav-logo-img" />
+        <span class="nav-brand-text">DIVERSE<br>INDUSTRIES</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html#advisory">Consulting</a>
+        <a href="index.html#ai-tools">AI Tools</a>
+        <a href="index.html#services">Catalog</a>
+        <a href="index.html#books">Books</a>
+        <a href="business-plan.html">Business Plan</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+      <a href="index.html#contact" class="nav-cta">Get Started</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html#advisory" onclick="closeMobile()">Consulting</a>
+    <a href="index.html#ai-tools" onclick="closeMobile()">AI Tools</a>
+    <a href="index.html#services" onclick="closeMobile()">Catalog</a>
+    <a href="index.html#books" onclick="closeMobile()">Books</a>
+    <a href="business-plan.html" onclick="closeMobile()">Business Plan</a>
+    <a href="index.html#about" onclick="closeMobile()">About</a>
+    <a href="index.html#contact" onclick="closeMobile()">Contact</a>
+    <a href="index.html#contact" class="btn btn-primary" onclick="closeMobile()">Get Started</a>
+  </div>
+
+  <!-- ─── Page heading block ─── -->
+  <section class="doc-hero" id="plan">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Business Plan</span>
+<h1 class="section-title">Business Plan: Diverse Industries Inc.</h1>
+        <p class="section-sub">This is the business plan of Diverse Industries Inc., a one-person software studio in Atlanta, Georgia, published here as customer-facing material on the company's own site. Every statement in it comes from the company's own records and live properties as verified on December 29, 2026.</p>
+      </div>
+      <p class="doc-meta"><strong>Prepared for publication on <a href="https://www.diverseindustriesinc.com">www.diverseindustriesinc.com</a></strong><br /><strong>Date: December 29, 2026</strong></p>
+    </div>
+  </section>
+
+  <!-- ─── Plan body ─── -->
+  <div class="doc-body">
+    <div class="container">
+
+      <div class="doc-note">
+        <p><strong>Basis.</strong> Every statement comes from the company's own records and live properties as verified on December 29, 2026. Measured amounts carry the date they were read. Unmeasured items are described as unmeasured rather than estimated, and figures that need an outside source are identified as still to be sourced before they appear in customer-facing material. This plan makes no claim about revenue, customers, rankings, approval outcomes, or results, because as of the date above the company has none to report.</p>
+      </div>
+
+      <hr class="doc-hr" />
+
+      <section class="doc-section">
+<h2 class="doc-h2">1. Executive Summary</h2>
+        <p>Diverse Industries Inc. is a one-person software studio in Atlanta, Georgia. It sells 29 live apps — 28 hosted on Vercel and one on GitHub Pages — plus five published Gumroad products and the $297 bundle, across 7 categories, priced from $9 to $297 one time, to solo real estate agents, mortgage brokers, and small business owners. It also sells advisory work, a resold business-credit and funding-readiness platform at $2,995, and a published book series.</p>
+        <p>The company is built as one umbrella with one front door. A customer who needs strategy advice, a client-management system, an AI prompt studio, a funding-readiness assessment, and a book can buy all of it from one company instead of hunting down a separate vendor for each problem. Four lines sit under that umbrella:</p>
+        <ul>
+          <li><strong>Advisory</strong>, the front door: Business Strategy, AI Integration, Staffing and Talent, and Sales and Marketing.</li>
+          <li><strong>The tool catalogue</strong>: 29 live apps — 28 hosted on Vercel and one on GitHub Pages — plus five published Gumroad products and the $297 bundle, across 7 categories, doing the day-to-day work at $9 to $297 one time, no subscriptions.</li>
+          <li><strong><a href="business-finance-suite.html">The Business Finance Suite</a></strong>: a white-labelled business-credit and funding-readiness platform at $2,995 one time.</li>
+          <li><strong>Books and education</strong>: a published series sold through Amazon KDP, plus free Blueprints, Guides, and Financial Education material, the tier a customer can work through without buying anything.</li>
+        </ul>
+        <p>Every app was built for Anthony Watson's own work first, then released for sale.</p>
+        <p><strong>Current financial state, stated without spin.</strong> As of December 29, 2026 the business has recorded no revenue on any line. The $297 bundle has zero sales. The five further Gumroad products listed alongside it show no sales count. Stripe shows 0 payments and $0.00 across two accounts. KDP shows 0 book sales. The Business Finance Suite shows 0 enrollments, 0 open leads, and 1 client, which is the company itself. The cold-email campaign has gone out in three waves and produced 0 replies and 0 customers. Nothing at the $750, $1,500, or $2,500 book licence tiers has sold.</p>
+        <p>What follows is the mechanism rather than a projection: how the four lines are sequenced so a customer who starts with a $9 tool can later buy a $297 bundle, an advisory engagement, and the $2,995 suite, all from the same company.</p>
+      </section>
+
+      <hr class="doc-hr" />
+
+      <section class="doc-section">
+<h2 class="doc-h2">2. Company Description</h2>
+<h3 class="doc-h3">Identity and registration</h3>
+        <table class="doc-table">
+          <thead>
+            <tr><th scope="col">Item</th><th scope="col">Detail</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Legal name</td><td>DIVERSE INDUSTRIES INC.</td></tr>
+            <tr><td>Site brand</td><td>Diverse Industries Inc.</td></tr>
+            <tr><td>Entity type</td><td>S Corporation, per the company's IRS Form 1099 filing</td></tr>
+            <tr><td>EIN</td><td>475646633</td></tr>
+            <tr><td>DUNS</td><td>080146768</td></tr>
+            <tr><td>Address of record</td><td>3355 Lenox Rd NE, Suite 750, Atlanta, GA 30326</td></tr>
+            <tr><td>Published contact</td><td><a href="mailto:support@diverseinc.net">support@diverseinc.net</a>, (678) 444-4192</td></tr>
+            <tr><td>Founder and sole operator</td><td>Anthony Watson</td></tr>
+            <tr><td>Employees</td><td>None hired. The company runs on one person.</td></tr>
+          </tbody>
+        </table>
+        <p><strong>Live properties.</strong> The primary site is <a href="https://www.diverseindustriesinc.com">www.diverseindustriesinc.com</a>, and <a href="https://diverseinc.net">diverseinc.net</a> serves identical content. The catalogue storefront is <a href="https://store.diverseindustriesinc.com">store.diverseindustriesinc.com</a>, and checkout runs through <a href="https://diverseinc.gumroad.com">diverseinc.gumroad.com</a>. The Business Finance Suite reaches clients through a white-labelled client application hosted for the company.</p>
+        <p><strong>Industry classification.</strong> Primary: NAICS 513210, Software Publishers (NAICS 2022), corresponding to NAICS 511210 under the 2017 manual, and SIC 7372, Prepackaged Software. Secondary: management and strategy consulting (541611), computer systems design with an AI integration focus (541512), marketing and advertising consulting (541613), employment placement (561311), temporary help services (561320), direct mail advertising (541860), and book publishing (513130). The full list of codes is in the appendix.</p>
+<h3 class="doc-h3">Business model</h3>
+        <p>Diverse Industries Inc. is a single front door to four lines of work, and the value of the umbrella is that a customer never has to assemble it from separate suppliers. A solo agent who buys DealFlow for pipeline tracking is buying from a company that can also advise on the pipeline, assess business credit and funding readiness, and hand over a blueprint for running the whole operation. The catalogue is not a side business. It is the software layer of the same relationship that advisory opens and the Business Finance Suite extends, and the free Blueprints, Guides, and Financial Education material is the entry point feeding both.</p>
+        <p>The commercial model is uncomplicated. Catalogue products are purchased once, from $9 to $297, with no renewal, no seat count, and no subscription. The Business Finance Suite is a single $2,995 transaction. Books are sold through Amazon KDP at platform-set prices, and advisory is quoted per engagement. Every transaction stands alone, so there is no recurring revenue to forecast. The founder builds the software, runs the site, processes sales, publishes the books, and delivers the advisory work.</p>
+      </section>
+
+      <hr class="doc-hr" />
+
+      <section class="doc-section">
+<h2 class="doc-h2">3. Products and Services</h2>
+        <p>The four lines below are the branches of one company, listed in the order a customer is most likely to meet them.</p>
+<h3 class="doc-h3">3.1 Advisory</h3>
+        <p><strong>What it is.</strong> The site presents five services. Four are advisory, and they are the engagements that start a relationship with the company: Business Strategy, AI Integration, Staffing and Talent, and Sales and Marketing. Each is delivered by the same person who builds the software, so the advice and the tools come from one source. The fifth listed service, the Business Finance Suite, is covered separately because it is a product with a set price rather than a scoped engagement.</p>
+        <p><strong>Who it is for.</strong> Solo real estate agents, mortgage brokers, and small business owners who need strategy, an AI workflow applied to their business, hiring help, or a sales and marketing plan, and who would rather buy the software and the guidance from one place.</p>
+        <p><strong>What it costs.</strong> Scoped and quoted per engagement. Per-engagement advisory pricing is not published as a fixed price; each engagement is quoted individually.</p>
+<h3 class="doc-h3">3.2 The tool catalogue</h3>
+        <p><strong>What it is.</strong> Twenty-nine live apps across seven categories: AI Tool Suite (12), Business Suite (8), Real Estate (3), Blueprints and Guides (3), Financial Education (1), Kids and Learning (1), and Gaming (1). They span prompt and knowledge-base tools, app builders, a client relationship management system, pipeline and commission tracking, broker platforms, deal analysis and investment calculators, a white-label client portal, business launch blueprints, financial literacy material, and learning tools. 28 of the 29 are hosted on Vercel or a *.diverseindustriesinc.com subdomain, and the 29th, AI Prompt Studio, is hosted on GitHub Pages. Five further products are published through Gumroad, alongside the $297 bundle. The full list is in the appendix.</p>
+        <p>Every app is live and opens in a browser with no signup, no credit card, and no email address required, so a customer can use a tool before deciding to buy it.</p>
+        <p><strong>Who it is for.</strong> The same operators the catalogue is built for, plus anyone who works inside a large language model and wants to do more with it. The apps were built for the founder's own work first, which is why the catalogue reads as working software rather than a feature list.</p>
+        <p><strong>What it costs.</strong> Individual apps from $29 one time. The bundle is $297 one time, with a 30-day money-back guarantee, instant download, and re-download from the Gumroad library at any time. Published paid prices: PromptForge Pro $29, CloseConnect $29, DealFlow $79, and DealIQ Pro $39. The remaining apps carry no paid option and are free to use. The catalogue is buy-once, not a subscription, and nothing renews.</p>
+<h3 class="doc-h3">3.3 The Business Finance Suite</h3>
+        <p><strong>What it is.</strong> A white-labelled business-credit and funding-readiness platform that the company resells under its own name. It produces a Funding-Ready Score and an SBA Readiness Score, and the platform states that more than 125 SBA Readiness factors affect eligibility. It is a readiness assessment: it shows where a business stands against those factors, so the owner knows what to work on and what to discuss with a lender. It does not approve or decline funding, and the company makes no promise about approval outcomes.</p>
+        <p><strong>Who it is for.</strong> Owners of small businesses who want to understand their business credit position and funding readiness before they approach a lender or a funding partner.</p>
+        <p><strong>What it costs.</strong> $2,995 one time. The price sits at the public floor set by the reseller agreement the company holds with the platform provider, so the suite is sold at $2,995. Partner certification under that agreement was at 0% complete as of December 28, 2026. The partner dashboard as of December 29, 2026 showed 1 client, which is the company itself, along with 0 open leads, 0 enrollments, and 0 credits.</p>
+<h3 class="doc-h3">3.4 Books and education</h3>
+        <p><strong>What it is.</strong> A published book series led by "Book 1 - The First 24 Hours", sold through Amazon KDP. Alongside it sit the free catalogue material: the Blueprints and Guides category, holding a pest-control business blueprint, an automotive diagnostic prompt library, and an open-source AI stack blueprint, and the Financial Education Hub, covering financial literacy topics including UCC filings and debt validation. This tier is free, requires no signup, and lets an operator work through a problem without buying anything first.</p>
+        <p><strong>Who it is for.</strong> Owners and operators who want to solve a specific problem themselves, and readers who want the longer-form version of the same material.</p>
+        <p><strong>What it costs.</strong> The books are sold through Amazon KDP at platform-set prices, which are set by Amazon KDP and are not stated here. Three book licence tiers are also offered, at $750, $1,500, and $2,500, with nothing sold as of December 29, 2026.</p>
+      </section>
+
+      <hr class="doc-hr" />
+
+      <section class="doc-section">
+<h2 class="doc-h2">4. Market Analysis</h2>
+<h3 class="doc-h3">4.1 The customer</h3>
+        <p>The primary customer is a solo operator, most often a solo real estate agent, a mortgage broker, or a small business owner. The defining characteristic, stated by the founder on the company's own site, is that they are "squeezed by monthly subscriptions for tools that should be a one-time purchase." These operators run their own pipeline, follow up their own leads, prepare their own listings and documents, and handle their own compliance, and they are the group most likely paying several separate subscriptions for tools they use in bursts.</p>
+<h3 class="doc-h3">4.2 Alternatives a buyer is comparing</h3>
+        <ul>
+          <li><strong>Subscription AI-tool suites.</strong> Broad suites sold monthly or annually, usually on a seat or workspace model. They win on breadth and vendor support and lose when tools are used intermittently. The catalogue is positioned against them on ownership, not on price alone.</li>
+          <li><strong>AI-tool marketplaces.</strong> Large catalogs of individually priced tools with far more selection. The catalogue competes on a narrower operator-specific set that can be bought as one bundle and on reaching the person who built the tools.</li>
+          <li><strong>Do-it-yourself prompt packs.</strong> Low-cost template packs of prompts or documents to adapt. The catalogue competes on execution: packs are prompts, the catalogue ships working applications.</li>
+          <li><strong>Adjacent software.</strong> Established CRM and brokerage platforms with recurring pricing, named as competitors in the tools' own product copy.</li>
+          <li><strong>Adjacent services.</strong> Independent consultants and specialist firms for strategy, staffing, or funding work. Against these, the umbrella is the difference: the same company provides the advice, the software, and the readiness assessment.</li>
+        </ul>
+<h3 class="doc-h3">4.3 Trends the company is responding to</h3>
+        <ul>
+          <li><strong>Ownership over access.</strong> Buyers in this segment increasingly push back on recurring costs for tools they use intermittently, and a one-time purchase is familiar to them.</li>
+          <li><strong>Lower cost of production.</strong> Shipping a working browser application is now inexpensive enough for one operator to produce a catalogue of this size.</li>
+          <li><strong>Consolidation.</strong> Buyers prefer fewer vendors, which favors one name behind software, advice, funding readiness, and education.</li>
+          <li><strong>Workflow over features.</strong> Operators pay for a complete workflow rather than a category leader, which is why the catalogue is grouped around a working week.</li>
+          <li><strong>Discovery through search and content.</strong> Buyers find tools through search and written material as much as through marketplace listings, which is why the free guides and the published books belong to the offer.</li>
+        </ul>
+<h3 class="doc-h3">4.4 Size of the opportunity</h3>
+        <p>A quantified market size has not been measured and is not stated here. Total addressable market for solo real estate agents, mortgage brokers, and small business owners in the served geography is not stated. Annual software spend by that group is not stated. Share of that spend paid in recurring subscriptions is not stated. Addressable market for one-time-purchase tool bundles is not stated. Each figure should come from a published government or industry source before it appears in customer-facing material.</p>
+<h3 class="doc-h3">4.5 Risks in this market</h3>
+        <p>The company has no customer base, no references, and no ratings, so the site carries no social proof. It competes against funded competitors with larger catalogues. It is a single-operator business, so delivery capacity is finite and an engagement competes directly with product development for the founder's time. It also depends on third parties for checkout, hosting, and model access.</p>
+      </section>
+
+      <hr class="doc-hr" />
+
+      <section class="doc-section">
+<h2 class="doc-h2">5. Marketing and Sales Strategy</h2>
+<h3 class="doc-h3">5.1 The funnel the umbrella is designed to produce</h3>
+        <p>The sequence runs free material, small purchase, larger purchase, relationship.</p>
+        <ol>
+          <li><strong>Entry points.</strong> The free apps, the Blueprints and Guides, and the Financial Education Hub let a stranger use something useful with no signup and no email required. The $9 prompt pack is the cheapest paid download.</li>
+          <li><strong>First transaction.</strong> An individual app at $29 converts a user into a buyer with a Gumroad account and a receipt.</li>
+          <li><strong>Consolidation.</strong> The $297 bundle is the natural next step for a buyer who has used two or three apps and does not want to price each one separately.</li>
+          <li><strong>Relationship.</strong> An advisory engagement applies the catalogue to the customer's own operation, where the highest-value work sits.</li>
+          <li><strong>Funding readiness.</strong> The $2,995 suite is the top of the line and depends on an existing trust relationship.</li>
+        </ol>
+<h3 class="doc-h3">5.2 Channels</h3>
+        <p><a href="https://www.diverseindustriesinc.com">www.diverseindustriesinc.com</a> is the primary property and the reference for the catalogue, the services, and the company's story, and every other channel points back to it. <a href="https://store.diverseindustriesinc.com">store.diverseindustriesinc.com</a> is the browsable catalogue and the path to checkout. <a href="https://diverseinc.gumroad.com">diverseinc.gumroad.com</a> handles payment, delivery, the money-back window, and the customer library. The site and storefront collect email addresses for product updates, and the site links its presence on Facebook, X, Instagram, YouTube, and LinkedIn. Cold-email campaigns run on Resend.</p>
+<h3 class="doc-h3">5.3 The cold-email program as it stands</h3>
+        <p>Three waves have gone out to brokerage and business-owner contacts. The program carries a 111-entry suppression list and a working one-click unsubscribe, includes a postal address, and makes no outcome promise and no earnings claim. As of December 29, 2026 it has produced 0 replies and 0 customers. It is at the stage where list quality, offer design, and follow-up are unresolved questions rather than proven channels, and it should be described that way in any customer-facing conversation.</p>
+<h3 class="doc-h3">5.4 Pricing and packaging</h3>
+        <p>The catalogue entry point is $29, the bundle is $297, the Business Finance Suite is $2,995, and advisory is quoted per engagement. No product on the catalogue renews automatically. Books are sold through KDP at platform-set prices. Per-engagement advisory pricing is not published as a fixed price; each engagement is quoted individually.</p>
+<h3 class="doc-h3">5.5 Public-site accuracy</h3>
+        <p>The site's own copy must stay accurate for this plan to be credible. Before publication, the public copy should be checked against the catalogue so that no product description conflicts with the buy-once model, and so that no testimonial, rating, customer count, or years-in-business statement appears anywhere on the site that the company cannot document. No customer testimonials or ratings are published in this plan, because the company has no customers to date. Items requiring correction are tracked separately and are not published in this plan.</p>
+      </section>
+
+      <hr class="doc-hr" />
+
+      <section class="doc-section">
+<h2 class="doc-h2">6. Management Team</h2>
+        <p>Diverse Industries Inc. has one person on its team: <strong>Anthony Watson</strong>, founder and sole operator, working from Atlanta, Georgia. No employees have been hired, and there is no second founder, no management team, and no advisory board.</p>
+        <p>What is actually known about the operating model:</p>
+        <ul>
+          <li><strong>Build first, sell second.</strong> Every app was built for the founder's own work before it was offered for sale. This is the company's stated method and the reason the catalogue exists in its current shape.</li>
+          <li><strong>Full scope of operations.</strong> The same person builds and deploys the software, runs the site and storefront, processes sales and refunds, publishes through Amazon KDP, sends the email campaigns, maintains the partner certification, and delivers advisory engagements. There is no separate sales, support, engineering, or marketing team.</li>
+          <li><strong>Direct buyer contact.</strong> Customers reach the founder through the site's contact form, email, and phone. The site publishes a response time of within 24 hours, Monday through Friday.</li>
+          <li><strong>Advisory from the same practice.</strong> The advisory services are not sold from a separate consultancy. They are delivered by the person who operates the tools and workflows the advice covers.</li>
+          <li><strong>Capacity is the constraint.</strong> Delivery capacity for consulting is limited, and every hour spent on an engagement is an hour not spent on the catalogue. That is the central operating trade-off in the business.</li>
+          <li><strong>No claims about credentials or tenure.</strong> Any statement about years in business, professional history, or results delivered to prior clients must be verified by the founder against the source before use, because the company has no client record to point to.</li>
+        </ul>
+      </section>
+
+      <hr class="doc-hr" />
+
+      <section class="doc-section">
+<h2 class="doc-h2">7. Financial Plan</h2>
+<h3 class="doc-h3">7.1 Measured position</h3>
+        <p>All figures were read on December 29, 2026 unless a different date is stated.</p>
+        <table class="doc-table">
+          <thead>
+            <tr><th scope="col">Revenue line</th><th scope="col">Measured result</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Gumroad bundle</td><td>0 sales</td></tr>
+            <tr><td>Other five Gumroad listings</td><td>The store shows no sales count for them.</td></tr>
+            <tr><td>Stripe</td><td>0 payments, $0.00 across two accounts</td></tr>
+            <tr><td>Amazon KDP</td><td>0 book sales</td></tr>
+            <tr><td>Business Finance Suite</td><td>0 enrollments, 0 open leads, 0 credits, 1 client, which is the company itself</td></tr>
+            <tr><td>Cold-email campaign</td><td>0 replies, 0 customers across three waves</td></tr>
+            <tr><td>Book licence tiers, $750 / $1,500 / $2,500</td><td>Nothing sold</td></tr>
+          </tbody>
+        </table>
+        <p><strong>Total receipts to date: $0.00.</strong> The business has not yet sold.</p>
+<h3 class="doc-h3">7.2 Price points</h3>
+        <p>Catalogue products run from $9 to $297 one time, and the bundle is $297 with a 30-day money-back guarantee. The Business Finance Suite is $2,995 one time, at the reseller agreement's public price floor. Books are sold through Amazon KDP at platform-set prices, which are set by Amazon KDP and are not stated here, with licence tiers at $750, $1,500, and $2,500. Advisory is quoted per engagement, and per-engagement pricing is not published as a fixed price.</p>
+<h3 class="doc-h3">7.3 Cost base</h3>
+        <ul>
+          <li><strong>Payroll: none.</strong> There are no employees, so there is no payroll, no employer tax, and no benefits cost.</li>
+          <li><strong>Transaction fees:</strong> Gumroad and Stripe fees per transaction, not measured as of December 29, 2026.</li>
+          <li><strong>Hosting:</strong> costs of the deployed apps and sites, not measured as of December 29, 2026.</li>
+          <li><strong>Model and API usage:</strong> costs of the AI APIs the apps call, not measured as of December 29, 2026.</li>
+          <li><strong>Refunds:</strong> the 30-day money-back guarantee is a stated obligation on every catalogue sale, and refunds paid to date are zero because there have been no sales.</li>
+          <li><strong>Partner certification:</strong> the work to complete Section Seven is outstanding as of December 28, 2026, and its cost is not measured as of December 29, 2026.</li>
+        </ul>
+<h3 class="doc-h3">7.4 Why this plan contains no revenue forecast</h3>
+        <p>Any forecast here would rest on inputs that have not been measured: there is no conversion rate from the free tier, no recorded purchase rate, no customer acquisition cost, and no sales history, because there are no sales. A three-year revenue table today would look precise and would not be. The company will publish projections only when they are built on measured inputs, and anything published before then must be labeled as an estimate and kept separate from measured results. What can be said with certainty today is the shape of the model: every sale is a one-time transaction, there is no recurring revenue, there is no payroll, and the cost base is software infrastructure plus the founder's time.</p>
+      </section>
+
+      <hr class="doc-hr" />
+
+      <section class="doc-section">
+<h2 class="doc-h2">8. Operational Plan</h2>
+<h3 class="doc-h3">8.1 Location and footprint</h3>
+        <p>The company operates from Atlanta, Georgia, with the address of record at 3355 Lenox Rd NE, Suite 750, Atlanta, GA 30326. Delivery is entirely digital: browser-based applications, digital downloads through Gumroad, books through Amazon KDP, and email and phone support. There is no staff, no office operations, and no physical delivery function.</p>
+<h3 class="doc-h3">8.2 Technology stack</h3>
+        <p>The stack named on the company's own site: OpenAI and large language model APIs, Vercel and cloud infrastructure, Gumroad and payment processing, DeepSeek and AI services, GitHub and deployment, and Formspree for forms. The catalogue runs as web applications in a browser and requires no installation from the customer.</p>
+<h3 class="doc-h3">8.3 Legal and compliance posture</h3>
+        <ul>
+          <li><strong>Entity and registration.</strong> S Corporation status per the company's Form 1099 filing, with EIN and DUNS on record, and a registered address and published contact details that meet the postal-contact requirement.</li>
+          <li><strong>Reseller agreement.</strong> The Business Finance Suite is sold under a signed reseller partner agreement, version 1.0, reference 562, which sets a public price floor of $2,995 and includes partner certification requirements. Section Seven was 0% complete as of December 28, 2026.</li>
+          <li><strong>Refund policy.</strong> A 30-day money-back guarantee applies to catalogue purchases and is processed by the company.</li>
+          <li><strong>Email compliance.</strong> The cold-email program operates on a suppression list of 111 entries, provides a working one-click unsubscribe, includes a postal address, and makes no outcome promise and no earnings claim.</li>
+          <li><strong>What the company does not claim.</strong> No promise of funding approval, no credit-score outcome promise, and no earnings promise. The Business Finance Suite is presented as a readiness assessment reporting a Funding-Ready Score and an SBA Readiness Score against the platform's stated factors.</li>
+          <li><strong>Legal pages and compliance status.</strong> The Terms and Conditions and Privacy Policy pages linked from the site footer are published and were verified live on December 29, 2026, returning HTTP 200 at <a href="https://www.diverseindustriesinc.com/terms.html">www.diverseindustriesinc.com/terms.html</a> and <a href="https://www.diverseindustriesinc.com/privacy-policy.html">www.diverseindustriesinc.com/privacy-policy.html</a>. The published Privacy Policy names the trackers and providers actually loaded on the site. Whether a separate published refund-processing procedure exists has not been determined; the refund terms themselves are set out in the published Terms and Conditions.</li>
+        </ul>
+<h3 class="doc-h3">8.4 Delivery process</h3>
+        <p>A visitor opens any app in the browser with no signup, no credit card, and no email address, and uses the tool directly. A buyer selects a product on the storefront and pays through Gumroad, where individual apps run from $29 and the bundle of 25 AI tools plus 13 blueprints is $297 one time. Delivery is instant and digital, with re-download available from the Gumroad library at any time, and a buyer may exercise the 30-day money-back guarantee through the company's support channels. Books are purchased through Amazon KDP and fulfilled by that platform. Advisory work begins with an enquiry through the site's contact form, email address, or phone number, followed by a scoping conversation and a per-engagement quote. The Business Finance Suite is delivered through the white-labelled client application, where a client signs in, works through the readiness assessment, and reviews the Funding-Ready Score and SBA Readiness Score.</p>
+<h3 class="doc-h3">8.5 Staffing plan</h3>
+        <p>There is no staff plan because there is no staff. The near-term operating priority is to keep the catalogue live and correct while converting free usage into first transactions, and to complete the outstanding partner certification so the Business Finance Suite can be sold in good order. If advisory demand grows past what one person can deliver, the first options to evaluate are subcontracted advisory delivery or a narrower published scope for the $2,995 suite. Which one to take depends on the founder's decision and on demand that has not yet been measured.</p>
+      </section>
+
+      <hr class="doc-hr" />
+
+      <section class="doc-section">
+<h2 class="doc-h2">9. Appendix</h2>
+<h3 class="doc-h3">9.1 Catalogue by category, with published prices</h3>
+        <p>Read from store.diverseindustriesinc.com on December 29, 2026. Apps shown without a price are listed with an open-in-browser link and no purchase price.</p>
+        <p><strong>AI Tool Suite (12).</strong> PromptForge Pro, $29 one time; Standalone Apps Dashboard; RAG Command Center; OKF Studio; AI Prompt Studio; AI Prompt Teacher; API Hub v5; Diverse Studio Pro; AppForge AI Pro; AI Prompt Architect; AI Format Studio Pro; AI Prompt Business Kit.</p>
+        <p><strong>Business Suite (8).</strong> DualBroker CRM; DealFlow, $79 one time; All-in-One Broker Platform; White-Label Broker Platform; Follow-Up Mastery; Equity Access Suite; My Business AI Toolkit; 10DLC Register AI.</p>
+        <p><strong>Real Estate (3).</strong> DealIQ Pro, $39 one time; InvestorPro; CloseConnect, $29 one time.</p>
+        <p><strong>Blueprints and Guides (3).</strong> Pest Control Blueprint v9; AI Mechanic; Open-Source AI Blueprint.</p>
+        <p><strong>Financial Education (1).</strong> Financial Education Hub.</p>
+        <p><strong>Kids and Learning (1).</strong> Kids AI Hub.</p>
+        <p><strong>Gaming (1).</strong> Poker GTO Blueprint.</p>
+        <p><strong>Bundle.</strong> Diverse Industries Bundle, $297 one time, 30-day money-back guarantee — 25 AI tools plus 13 business blueprints and prompt guides — at <a href="https://diverseinc.gumroad.com/l/diverse-bundle-2026">diverseinc.gumroad.com/l/diverse-bundle-2026</a>.</p>
+        <p><strong>$9 prompt pack.</strong> 10 AI Prompts Every Real Estate Agent Needs, $9 one time, instant download.</p>
+        <p><strong>Further Gumroad products.</strong> 50 ChatGPT Prompts for Real Estate Agents, $19 one time; 50 ChatGPT Prompts for Fitness Coaches, $19 one time; 50 ChatGPT Prompts for Job Seekers, $19 one time; THE AMERICAN SYSTEM — Complete Series + Workshop, $69.99 one time.</p>
+<h3 class="doc-h3">9.2 Books and education</h3>
+        <ul>
+          <li>"Book 1 - The First 24 Hours" leads a published series sold through Amazon KDP. KDP sales as of December 29, 2026: 0.</li>
+          <li>Book licence tiers at $750, $1,500, and $2,500. Nothing sold as of December 29, 2026.</li>
+          <li>Free in the catalogue: Pest Control Blueprint v9, AI Mechanic, Open-Source AI Blueprint, and the Financial Education Hub.</li>
+        </ul>
+<h3 class="doc-h3">9.3 Business Finance Suite</h3>
+        <ul>
+          <li>White-labelled business-credit and funding-readiness platform, resold under the company's own name.</li>
+          <li>Outputs: Funding-Ready Score and SBA Readiness Score. The platform states that more than 125 SBA Readiness factors affect eligibility.</li>
+          <li>Price: $2,995 one time, at the reseller agreement's public price floor. Agreement: Reseller Partner Agreement v1.0, reference 562.</li>
+          <li>Partner certification Section Seven: 0% complete as of December 28, 2026.</li>
+          <li>Partner dashboard as of December 29, 2026: 1 client (the company itself), 0 open leads, 0 enrollments, 0 credits.</li>
+        </ul>
+<h3 class="doc-h3">9.4 Cold-email campaign</h3>
+        <ul>
+          <li>Platform: Resend. Waves sent: 3. Recipients: brokerage and business-owner contacts.</li>
+          <li>Suppression list: 111 entries. One-click unsubscribe: working. Postal address: included.</li>
+          <li>No outcome promise and no earnings claim in the copy.</li>
+          <li>Result as of December 29, 2026: 0 replies, 0 customers.</li>
+        </ul>
+<h3 class="doc-h3">9.5 Classification and entity codes</h3>
+        <ul>
+          <li>Primary: NAICS 513210, Software Publishers (NAICS 2022); NAICS 511210 (NAICS 2017); SIC 7372, Prepackaged Software.</li>
+          <li>Secondary: NAICS 541611, Administrative Management and General Management Consulting Services; 541512, Computer Systems Design Services; 541613, Marketing and Advertising Consulting Services; 561311, Employment Placement Agencies; 561320, Temporary Help Services; 541860, Direct Mail Advertising; 513130, Book Publishers.</li>
+          <li>EIN 475646633. DUNS 080146768. Entity type: S Corporation.</li>
+        </ul>
+<h3 class="doc-h3">9.6 Site copy reproduced verbatim</h3>
+        <p><strong>Page title:</strong> "Diverse Industries Inc. — AI + Business Consulting"</p>
+        <p><strong>Hero line:</strong> "We Build Businesses. We Build AI."</p>
+        <p><strong>Hero sub:</strong> "29 apps for solo real estate agents, mortgage brokers, and small business owners. Every tool built for my own work first, then released for you. Buy once, own it forever."</p>
+        <p><strong>About:</strong> "I started <strong>Diverse Industries Inc.</strong> because the operators with the hardest jobs — solo real estate agents, mortgage brokers, small business owners — keep getting squeezed by monthly subscriptions for tools that should be a one-time purchase."</p>
+        <p><strong>About:</strong> "I'm <strong>Anthony Watson</strong>, I run the company solo out of Atlanta, and every app in the catalog is something I built for my own work first before I ever sold it."</p>
+      </section>
+
+    </div>
+  </div>
+
+
+  <!-- ─── Footer ─── -->
+  <footer>
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="footer-brand-lockup">
+            <img src="assets/diverse-logo-512.png" alt="Diverse Industries Inc." class="footer-logo-img" />
+            <span class="footer-brand-text">DIVERSE INDUSTRIES</span>
+          </div>
+          <p>Software &amp; AI tools for solo operators. 29 apps, all buy-once, all free to demo. Built in Atlanta.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/diverseinc.net" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://twitter.com/diverseinc1" target="_blank" rel="noopener" aria-label="Twitter/X">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.74l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/diverseindustriesinc/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+            <a href="https://www.youtube.com/channel/UC4eXImv7aElpcC0tqOIzQQA" target="_blank" rel="noopener" aria-label="YouTube">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <a href="http://www.linkedin.com/in/awatsondiverseindustriesinc" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="index.html?service=strategy#contact">Business Strategy</a></li>
+            <li><a href="index.html?service=ai#contact">AI Integration</a></li>
+            <li><a href="index.html?service=staffing#contact">Staffing &amp; Talent</a></li>
+            <li><a href="index.html?service=marketing#contact">Sales &amp; Marketing</a></li>
+            <li><a href="business-finance-suite.html">Business Finance Suite</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>AI Tools</h4>
+          <ul>
+            <li><a href="https://dealiq.diverseindustriesinc.com/broker" target="_blank" rel="noopener">DealIQ Pro</a></li>
+            <li><a href="https://promptforge-seven-navy.vercel.app" target="_blank" rel="noopener">PromptForge Pro</a></li>
+            <li><a href="https://store.diverseindustriesinc.com" target="_blank" rel="noopener">DualBroker CRM</a></li>
+            <li><a href="https://rag-command-center.vercel.app" target="_blank" rel="noopener">RAG Command Center</a></li>
+            <li><a href="https://store.diverseindustriesinc.com" target="_blank" rel="noopener">Full Catalog →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="index.html#books">Books</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="https://store.diverseindustriesinc.com">AI Catalog</a></li>
+            <li><a href="https://diverseinc.net" target="_blank" rel="noopener">DiverseInc.net</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Diverse Industries Inc. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="terms.html">Terms & Conditions</a>
+          <a href="privacy-policy.html">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* ─── Navbar scroll ─── */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    /* ─── Mobile menu ─── */
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+    function closeMobile() { mobileMenu.classList.remove('open'); }
+  </script>
+</body>
+</html>
